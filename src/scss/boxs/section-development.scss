@@ -1,0 +1,18 @@
+.section-development {
+  &__plug.top {
+    .container {
+      padding-top: 80px;
+      @media (max-width: 767px) {
+        padding-top: 28px;
+      }
+    }
+  }
+  &__plug.bottom {
+    .container {
+      padding-bottom: 188px;
+      @media (max-width: 1100px) {
+        padding-bottom: 80px;
+      }
+    }
+  }
+}

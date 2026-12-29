@@ -1,0 +1,196 @@
+.card-step {
+  .title {
+    display: none;
+  }
+  &__link {
+    position: relative;
+    padding: 28px 57px;
+    display: flex;
+    justify-content: end;
+    min-height: 200px;
+    @media (min-width: 1001px) {
+      &:hover, &:focus-visible {
+        .card-step__video {
+          opacity: 1;
+        }
+        .card-step__img {
+          opacity: 1;
+        }
+      }
+    }
+    @media (max-width: 1100px) {
+      min-height: 119px;
+      padding: 20px 98px 20px 60px;
+    }
+    @media (max-width: 767px) {
+      min-height: 240px;
+      padding: 69px 12px 49px 12px;
+      justify-content: start;
+    }
+    &:has(.card-step__video) {
+      .card-step__img {
+        display: none;
+      }
+    }
+    &:has(.card-step__img) {
+      .card-step__video {
+        display: none;
+      }
+    }
+  }
+  &__number {
+    position: absolute;
+    z-index: 1;
+    top: 31px;
+    left: 32px;
+    color: var(--white, #FFF);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-transform: uppercase;
+    @media (max-width: 1100px) {
+      top: 20px;
+    }
+    @media (max-width: 767px) {
+      top: 28px;
+      left: 12px;
+    }
+  }
+  &__info {
+    position: relative;
+    z-index: 1;
+    width: 505px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    @media (max-width: 767px) {
+      gap: 8px;
+    }
+  }
+  &__title {
+    color: var(--white, #FFF);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 1;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    @media (max-width: 1100px) {
+      font-size: 18px;
+    }
+    @media (max-width: 767px) {
+      font-size: 20px;
+      -webkit-line-clamp: 2;
+    }
+  }
+  &__desc {
+    color: var(--white, #FFF);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    @media (max-width: 767px) {
+      -webkit-line-clamp: 4;
+    }
+  }
+  &__video {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    @media (max-width: 1000px) {
+      display: none;
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(190, 22, 34, 0.16) 0%, rgba(27, 27, 27, 0.20) 65.35%), linear-gradient(0deg, rgba(0, 0, 0, 0.60) 0%, rgba(0, 0, 0, 0.60) 100%);
+    }
+    &.load {
+      background-color: #0a0808;
+      video {
+        opacity: 0;
+      }
+      &::before {
+        content: '';
+        position: absolute;
+        top: calc(50% - 16px);
+        left: calc(50% - 16px);
+        width: 32px;
+        height: 32px;
+        border: 5px solid rgba(255, 255, 255, 0.705);
+        border-top-color: #BD1823;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+  &__img {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    opacity: 0;
+    transition: opacity 0.3s ease-in-out;
+    z-index: 0;
+    @media (max-width: 1000px) {
+      display: none;
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(90deg, rgba(190, 22, 34, 0.16) 0%, rgba(27, 27, 27, 0.20) 65.35%), linear-gradient(0deg, rgba(0, 0, 0, 0.60) 0%, rgba(0, 0, 0, 0.60) 100%);
+    }
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    &:has(.Load) {
+      img {
+        opacity: 0;
+      }
+      &::before {
+        content: '';
+        position: absolute;
+        top: calc(50% - 16px);
+        left: calc(50% - 16px);
+        width: 32px;
+        height: 32px;
+        border: 5px solid rgba(255, 255, 255, 0.705);
+        border-top-color: #BD1823;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+    }
+    &:has(.Load--error) {
+      img {
+        opacity: 0;
+      }
+    }
+  }
+}

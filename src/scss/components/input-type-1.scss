@@ -1,0 +1,86 @@
+.input-type-1 {
+  width: 100%;
+  position: relative;
+  &__input {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    color: #FFF;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    text-transform: uppercase;
+    padding: 0 10px 11px 10px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.60);
+    transition: border-color 0.3s ease, color 0.3s ease;
+    @media (max-width: 1100px) {
+      padding: 0 29px 11px 29px;
+    }
+    @media (max-width: 767px) {
+      padding: 0 12px 14px 12px;
+      font-size: 14px;
+    }
+    &.error {
+      border-color: #BE1622;
+      color: #BE1622;
+      & ~ .placeholder {
+        color: #BE1622;
+        i {
+          opacity: 1;
+        }
+      }
+      &::placeholder {
+        color: #BE1622;
+      }
+    }
+    &:not(:placeholder-shown) {
+      & ~ .placeholder {
+        opacity: 0;
+      }
+    }
+    &:focus, &:focus-visible {
+      outline: none;
+      border-color: #FFF;
+      & ~ .placeholder {
+        opacity: 0;
+      }
+    }
+    &:hover {
+      & ~ .placeholder {
+        opacity: 0;
+      }
+    }
+  }
+  .placeholder {
+    position: absolute;
+    left: 10px;
+    bottom: 11px;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    text-transform: uppercase;
+    @media (max-width: 1100px) {
+      left: 29px;
+    }
+    @media (max-width: 767px) {
+      left: 12px;
+      bottom: 14px;
+      font-size: 14px;
+    }
+    i {
+      opacity: 0.7;
+      color: #BE1622;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: 0.32px;
+      text-transform: uppercase;
+    }
+  }
+}

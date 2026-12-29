@@ -1,0 +1,39 @@
+.block-info {
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  @media (max-width: 767px) {
+    gap: 18px;
+  }
+  .name {
+    color: var(--txt, #333);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+  &__group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+  &__link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--txt, #333);
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    transition: color 0.3s ease;
+    .svg {
+      display: flex;
+    }
+    @media (min-width: 1001px) {
+      &:hover {
+        color: var(--primary, #BD1823);
+      }
+    }
+  }
+}

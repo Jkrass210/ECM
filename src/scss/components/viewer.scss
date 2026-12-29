@@ -1,0 +1,149 @@
+body:has(.viewer.is-open) {
+  overflow: hidden;
+}
+
+.viewer {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  align-items: center;
+  justify-content: center;
+  padding: 4.5rem 1rem 1rem;
+  background-color: rgba(0, 0, 0, 0.85);
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+
+  &.is-open {
+    display: flex;
+    animation: viewerFadeIn 0.3s ease-out;
+  }
+
+  &__content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    max-width: 100%;
+    max-height: 100%;
+    pointer-events: none;
+  }
+
+  &__image {
+    display: block;
+    max-width: 100%;
+    max-height: calc(100dvh - 5.5rem);
+    object-fit: contain;
+    pointer-events: auto;
+  }
+
+  &__frame {
+    display: block;
+    width: min(120rem, 100%);
+    height: calc(100dvh - 5.5rem);
+    border: 0;
+    background-color: var(--white, #fff);
+    pointer-events: auto;
+  }
+
+  &__close,
+  &__prev,
+  &__next {
+    position: absolute;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white, #fff);
+  }
+
+  &__close {
+    top: 0;
+    right: 0;
+    width: 3.75rem;
+    height: 3.75rem;
+  }
+
+  &__prev,
+  &__next {
+    top: 50%;
+    width: 3.75rem;
+    height: 3.75rem;
+    transform: translateY(-50%);
+    border-radius: 100%;
+    background-color: var(--gray-light-bg, #f8f8f8);
+    color: var(--primary, #bd1823);
+  }
+
+  &__prev {
+    left: 0.5rem;
+  }
+
+  &__next {
+    right: 0.5rem;
+  }
+
+  &--single {
+    .viewer__prev,
+    .viewer__next {
+      display: none;
+    }
+  }
+
+  @media (min-width: 1001px) {
+    padding: 5rem 5.5rem 1.5rem;
+
+    &__image,
+    &__frame {
+      max-height: calc(100dvh - 6.5rem);
+    }
+
+    &__frame {
+      height: calc(100dvh - 6.5rem);
+    }
+
+    &__close {
+      top: 1rem;
+      right: 1rem;
+      width: 2.5rem;
+      height: 2.5rem;
+
+      &:hover,
+      &:focus-visible {
+        opacity: 0.8;
+      }
+    }
+
+    &__prev,
+    &__next {
+      width: 3.75rem;
+      height: 3.75rem;
+
+      &:hover,
+      &:focus-visible {
+        background-color: var(--line, #ebebeb);
+      }
+    }
+
+    &__prev {
+      left: 1rem;
+    }
+
+    &__next {
+      right: 1rem;
+    }
+  }
+}
+
+@keyframes viewerFadeIn {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}

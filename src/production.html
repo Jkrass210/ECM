@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+@@include('html/components/head.html',{"title":"Производство"})
+<body>
+@@include('html/boxs/header.html')
+<main class="main">
+  <div class="crumb">
+    <div class="container">
+      <div class="crumb__list">
+        <a href="/" class="crumb__item">Главная</a>
+        <span class="crumb__item">Производство</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="section-page-hero page-hero-darker dark">
+    <div class="section-page-hero__img" style="background-image: url('img/section-page-hero/production.jpg');">
+      <!-- <img class="Load" img-lazy data-src="img/section-page-hero/production.jpg" alt="Производство"> если изображение только одно используем этот вариант-->
+      <picture>
+        <source data-srcset="img/section-page-hero/production.webp" type="image/webp" media="(min-width: 1100px)">
+        <source data-srcset="img/section-page-hero/production.jpg" media="(min-width: 1100px)">
+        <source data-srcset="img/section-page-hero/production1.webp" type="image/webp" media="(min-width: 767px)">
+        <source data-srcset="img/section-page-hero/production1.jpg" media="(min-width: 767px)">
+        <source data-srcset="img/section-page-hero/production2.webp" type="image/webp">
+        <img class="Load" img-lazy data-src="img/section-page-hero/production2.jpg" alt="Производство">
+      </picture>
+      <!-- если изображений 3 под каждое расширение экрана используем этот вариант который сейчас применен -->
+    </div>
+    <div class="section-page-hero__content">
+      <div class="container">
+        <div class="section-page-hero__wrapper">
+          <div class="section-page-hero__line-title">
+            <h1>Производство&nbsp;— <br> Высокотехнологичное сердце ЕЦМ </h1>
+          </div>
+          <div class="section-page-hero__line-desc">
+            <div class="text-box">
+              <p>Мы обеспечиваем полный спектр операций по металлообработке — от механической обработки и сварки до покраски и нанесения защитных покрытий Такой подход ускоряет выполнение заказов, обеспечивает стабильное качество и позволяет клиентам работать с одним надежным партнером вместо нескольких подрядчиков.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-advantages light">
+    <div class="container">
+      <div class="section-advantages__wrapper">
+        <div class="section-advantages__line-title">
+          <h2 class="section-advantages__title">преимущества</h2>
+          <div class="text-box">
+            <p>Производственные процессы в «ЕЦМ» отработаны годами. Мы делаем всё, чтобы наши клиенты получали лучшее</p>
+          </div>
+        </div>
+        <ul class="list-advantages list-reset">
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/1.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Широкий ассортимент</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/2.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Производство полного цикла</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/3.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Технологичное оборудование</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/4.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Безопасное производство</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/5.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Точные сроки</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/6.svg" alt="svg">
+                </div>
+
+                <h3 class="card-advantages__title">Продуманные логистические пути</h3>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-step dark">
+    <div class="container">
+      <div class="section-step__wrapper">
+        <div class="section-step__line-title">
+          <h2 class="section-step__title">этапы изготовления изделия</h2>
+          <p class="section-step__text">В своей работе мы используем гибкий подход – от мелкосерийного производства до крупносерийного выпуска. Количество выпускаемых деталей варьируется в зависимости от сложности изделия, что позволяет эффективно работать как с индивидуальными, так и с массовыми заказами.</p>
+        </div>
+        <ul class="list-step list-reset">
+          <li>
+            <article class="card-step js-card-hover-video--trigger"> <!-- если в карточке есть видео, то блок card-step__img не добавляем. если видео нет, то добавлякм блок card-step__img -->
+              <h3 class="title">Подготовка производства</h3>
+              <a href="#" class="card-step__link">
+                <span class="card-step__info">
+                  <span class="card-step__title">Подготовка производства</span>
+                  <span class="card-step__desc">Анализ технического задания, разработка технологической карты, выбор оптимального метода производства</span>
+                </span>
+                <!-- <span class="card-step__video js-card-hover-video" data-video-local="video/video.mp4"></span> -->
+                <span class="card-step__img">
+                  <img class="Load" img-lazy data-src="img/card-step/1.png" alt="img">
+                </span>
+              </a>
+            </article>
+          </li>
+          <li>
+            <article class="card-step js-card-hover-video--trigger">
+              <h3 class="title">Сварочные работы</h3>
+              <a href="#" class="card-step__link">
+                <span class="card-step__info">
+                  <span class="card-step__title">Сварочные работы</span>
+                  <span class="card-step__desc">Сварка металлоконструкций любой сложности с использованием современных сварочных аппаратов</span>
+                </span>
+                <span class="card-step__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <!-- <span class="card-step__img">
+                  <img class="Load" img-lazy data-src="img/card-step/1.png" alt="img">
+                </span> -->
+              </a>
+            </article>
+          </li>
+          <li>
+            <article class="card-step js-card-hover-video--trigger">
+              <h3 class="title">Контроль качества</h3>
+              <a href="#" class="card-step__link">
+                <span class="card-step__info">
+                  <span class="card-step__title">Контроль качества</span>
+                  <span class="card-step__desc">Проверка размеров, формы, шероховатости поверхности и других параметров на соответствие требованиям конструкторской документации</span>
+                </span>
+                <span class="card-step__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <!-- <span class="card-step__img">
+                  <img class="Load" img-lazy data-src="img/card-step/1.png" alt="img">
+                </span> -->
+              </a>
+            </article>
+          </li>
+          <li>
+            <article class="card-step js-card-hover-video--trigger">
+              <h3 class="title">Покрасочные работы</h3>
+              <a href="#" class="card-step__link">
+                <span class="card-step__info">
+                  <span class="card-step__title">Покрасочные работы</span>
+                  <span class="card-step__desc">Нанесение лакокрасочных покрытий для защиты от коррозии и придания изделию эстетичного внешнего вида</span>
+                </span>
+                <span class="card-step__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <!-- <span class="card-step__img">
+                  <img class="Load" img-lazy data-src="img/card-step/1.png" alt="img">
+                </span> -->
+              </a>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="box-video js-video-player" data-video="video/video.mp4">
+    <img class="Load" img-lazy data-src="img/box-video/1.jpg" alt="img">
+    <button class="btn-reset btn-play js-video-player--trigger">
+      <svg width="44" height="65" viewBox="0 0 44 65" fill="none">
+        <use href="img/sprite.svg#play"></use>
+      </svg>
+    </button>
+  </div>
+
+  @@include('html/boxs/feedback.html')
+</main>
+@@include('html/boxs/footer.html')
+</body>
+</html>

@@ -1,0 +1,67 @@
+.card-example {
+  padding: 12px 12px 20px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: #F6F6F6;
+  &__img {
+    position: relative;
+    width: 100%;
+    height: 240px;
+    img {
+      width: 100%;
+      height: 240px;
+      min-height: 240px;
+      max-height: 240px;
+      object-fit: cover;
+    }
+    &:has(.Load) {
+      img {
+        opacity: 0;
+      }
+      &::before {
+        content: '';
+        position: absolute;
+        top: calc(50% - 16px);
+        left: calc(50% - 16px);
+        width: 32px;
+        height: 32px;
+        border: 5px solid rgba(255, 255, 255, 0.705);
+        border-top-color: #BD1823;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+    }
+    &:has(.Load--error) {
+      background-color: #0a0808;
+      img {
+        opacity: 0;
+      }
+    }
+  }
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  &__title {
+    min-height: 48px;
+    color: #333;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+    letter-spacing: 0.4px;
+    text-transform: uppercase;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    @media (max-width: 767px) {
+      min-height: 39px;
+      font-size: 16px;
+      letter-spacing: 0.32px;
+    }
+  }
+}

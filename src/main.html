@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="ru">
+@@include('html/components/head.html',{"title":"Главная"})
+<body>
+@@include('html/boxs/header.html')
+<main class="main">
+  <section class="section section-hero dark" style="background-image: url('img/section-hero/1.webp');">
+    <!-- на блок js-banner-video для загруженного своего видео добавляем атрибут data-video-local (data-video-local="video/video.mp4") для видео со стороннего ресурса data-video -->
+    <div class="box-banner-video js-banner-video">
+      <!-- видео грузится когда блок на экране -->
+      <img class="Load" img-lazy data-src="img/section-hero/hero.gif" alt="gif" >
+    </div>
+    <div class="section-hero__content">
+      <div class="section-hero__content-top">
+        <div class="container">
+          <span class="alert-line"></span>
+        </div>
+      </div>
+      
+      <div class="section-hero__content-bottom line-top">
+        <div class="container">
+          <div class="section-hero__wrapper">
+            <div class="section-hero__title">
+              <h1>Металлообработка и&nbsp;производство изделий из металла на заказ</h1>
+            </div>
+            <div class="section-hero__text">
+              <div class="text-box">
+                <p>Группа компаний «ЕЦМ» решает полный спектр задач по металлообработке: от механических работ до покраски и доставки</p>
+              </div>
+              <button class="btn-reset btn-red btn-hover js-open-modal" data-modal="feedback-modal">
+                <span class="btn-hover-wrapper">
+                  <span class="text" data-text="Оставить заявку">Оставить заявку</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-services dark">
+    <div class="section-title line-down">
+      <div class="container">
+        <div class="section-title__wrapper">
+          <h2 class="section-title__title">услуги</h2>
+          <p class="section-title__text">Решаем полный спектр задач по металлообработке</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-services__content">
+      <span class="alert-line"></span>
+      <span class="alert-line"></span>
+      <span class="alert-line"></span>
+      <div class="container">
+        <ul class="list-reset list-services">
+          <li class="list-services__item list-services__item--wide-top">
+            <article class="card-service js-card-hover-video--trigger">
+              <h3 class="title">фрезерные работы</h3>
+              <a href="#" class="card-service__link">
+                <span class="card-service__img">
+                  <img img-lazy data-src="img/card-service/1.jpg" alt="img">
+                </span>
+                <span class="card-service__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <span class="card-service__title">фрезерные работы</span>
+                <span class="card-service__arrow">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <use href="img/sprite.svg#cardArrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </article>
+          </li>
+          <li class="list-services__item">
+            <article class="card-service js-card-hover-video--trigger">
+              <h3 class="title">токарные работы</h3>
+              <a href="#" class="card-service__link">
+                <span class="card-service__img">
+                  <img img-lazy data-src="img/card-service/2.jpg" alt="img">
+                </span>
+                <span class="card-service__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <span class="card-service__title">токарные работы</span>
+                <span class="card-service__arrow">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <use href="img/sprite.svg#cardArrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </article>
+          </li>
+          <li class="list-services__item">
+            <article class="card-service js-card-hover-video--trigger">
+              <h3 class="title">гибка металла</h3>
+              <a href="#" class="card-service__link">
+                <span class="card-service__img">
+                  <img img-lazy data-src="img/card-service/3.jpg" alt="img">
+                </span>
+                <span class="card-service__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <span class="card-service__title">гибка металла</span>
+                <span class="card-service__arrow">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <use href="img/sprite.svg#cardArrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </article>
+          </li>
+          <li class="list-services__item">
+            <article class="card-service js-card-hover-video--trigger">
+              <h3 class="title">лазерная резка</h3>
+              <a href="#" class="card-service__link">
+                <span class="card-service__img">
+                  <img img-lazy data-src="img/card-service/4.jpg" alt="img">
+                </span>
+                <span class="card-service__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <span class="card-service__title">лазерная резка</span>
+                <span class="card-service__arrow">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <use href="img/sprite.svg#cardArrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </article>
+          </li>
+          <li class="list-services__item">
+            <article class="card-service js-card-hover-video--trigger">
+              <h3 class="title">сварочные работы</h3>
+              <a href="#" class="card-service__link">
+                <span class="card-service__img">
+                  <img img-lazy data-src="img/card-service/5.jpg" alt="img">
+                </span>
+                <span class="card-service__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <span class="card-service__title">сварочные работы</span>
+                <span class="card-service__arrow">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <use href="img/sprite.svg#cardArrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </article>
+          </li>
+          <li class="list-services__item">
+            <article class="card-service js-card-hover-video--trigger">
+              <h3 class="title">термическая обработка</h3>
+              <a href="#" class="card-service__link">
+                <span class="card-service__img">
+                  <img img-lazy data-src="img/card-service/6.jpg" alt="img">
+                </span>
+                <span class="card-service__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <span class="card-service__title">термическая обработка</span>
+                <span class="card-service__arrow">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <use href="img/sprite.svg#cardArrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </article>
+          </li>
+          <li class="list-services__item list-services__item--wide-bottom">
+            <article class="card-service js-card-hover-video--trigger">
+              <h3 class="title">порошковая окраска</h3>
+              <a href="#" class="card-service__link">
+                <span class="card-service__img">
+                  <img img-lazy data-src="img/card-service/7.jpg" alt="img">
+                </span>
+                <span class="card-service__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <span class="card-service__title">порошковая окраска</span>
+                <span class="card-service__arrow">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <use href="img/sprite.svg#cardArrow"></use>
+                  </svg>
+                </span>
+              </a>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <section class="section section-about light">
+    <div class="section-title line-down">
+      <div class="container">
+        <div class="section-title__wrapper">
+          <h2 class="section-title__title">О компании</h2>
+          <p class="section-title__text"><span>успешно реализуем проекты</span> в сфере металлообработки и промышленного производства</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="section-about__content line-down">
+      <div class="container">
+        <div class="section-about__wrapper">
+          <div class="section-about__left">
+            <div class="section-about__img">
+              <img img-lazy data-src="img/section-about/1.jpg" alt="img">
+            </div>
+          </div>
+          <div class="section-about__right">
+            <div class="section-about__text">
+              <div class="text-box">
+                <p>Группа компаний «ЕЦМ» решает полный спектр задач по металлообработке: от механических работ до покраски и доставки. Благодаря собственному производству, а также индивидуальному подходу, наша продукция отличается своим качеством и уникальностью.</p>
+                <p>Производим металлические изделия и детали по чертежам заказчика любой сложности. Обработка металлов и сплавов выполняется на современных роботизированных металлообрабатывающих станках с чпу</p>
+              </div>
+            </div>
+            <div class="section-about__btn">
+              <a href="#" class="link-about btn-hover">
+                <span class="btn-hover-wrapper">
+                  <span class="text" data-text="О компании">О компании</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+  <section class="section section-production light">
+    <div class="section-title line-down">
+      <div class="container">
+        <div class="section-title__wrapper">
+          <h2 class="section-title__title">производство</h2>
+          <p class="section-title__text">наш главный подход к работе&nbsp;— <span>Качество без комромиссов</span></p>
+        </div>
+      </div>
+    </div>
+    <div class="section-production__content line-down">
+      <div class="container">
+        <div class="section-production__wrapper">
+          <div class="section-production__left">
+            <article class="card-production">
+              <div class="card-production__top">
+                <div class="text-box">
+                  <p>Независимо от масштаба задачи, срочности или сложности заказа, мы придерживаемся одного стандарта — без компромиссов в качестве. Для нас важно, чтобы каждый клиент получил продукт, которым можно гордиться.</p>
+                </div>
+              </div>
+              <div class="card-production__bottom">
+                <ul>
+                  <li>Полное соответствие чертежам</li>
+                  <li>Точные сроки</li>
+                  <li>Серийное производство</li>
+                  <li>Современное оборудование</li>
+                  <li>Строгий контроль качества</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+          <div class="section-production__right">
+            <div class="section-production__card-list">
+              <article class="card-info">
+                <div class="card-info__age">
+                  <span>15<i>лет</i></span>
+                </div>
+                <h4 class="card-info__title">производственного опыта</h4>
+              </article>
+              <article class="card-info">
+                <div class="card-info__age">
+                  <span>25+</span>
+                </div>
+                <h4 class="card-info__title">станков ЧПУ для различных задач</h4>
+              </article>
+              <article class="card-info">
+                <div class="card-info__age">
+                  <span>80+</span>
+                </div>
+                <h4 class="card-info__title">сотрудников в штате</h4>
+              </article>
+              <article class="card-service js-card-hover-video--trigger">
+                <h3 class="title">о производстве</h3>
+                <a href="#" class="card-service__link">
+                  <span class="card-service__img">
+                    <img img-lazy data-src="img/link-production/bg.jpg" alt="img">
+                  </span>
+                  <span class="card-service__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                  <span class="card-service__title">о производстве</span>
+                  <span class="card-service__arrow">
+                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                      <use href="img/sprite.svg#cardArrow"></use>
+                    </svg>
+                  </span>
+                </a>
+              </article>
+              <!-- <a href="#" class="link-production">
+                <span class="link-production__img">
+                  <img img-lazy data-src="img/link-production/bg.jpg" alt="img">
+                </span>
+                <span class="link-production__arrow">
+                  <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                    <use href="img/sprite.svg#cardArrow"></use>
+                  </svg>
+                </span>
+                <span class="link-production__text">о производстве</span>
+              </a> -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-production__plug">
+      <div class="container"></div>
+    </div>
+  </section>
+  <section class="section section-career dark">
+    <!-- на блок js-banner-video для загруженного своего видео добавляем атрибут data-video-local (data-video-local="video/video.mp4") для видео со стороннего ресурса data-video -->
+    <div class="box-banner-video js-banner-video">
+      <img img-lazy data-src="img/section-career/bg.jpg" alt="jpg" >
+    </div>
+    <div class="section-title line-down">
+      <div class="container">
+        <div class="section-title__wrapper">
+          <h2 class="section-title__title">Карьера</h2>
+          <p class="section-title__text">Ваша карьера <br> в надежной компании</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-career__content-top line-down">
+      <div class="container">
+        <div class="section-career__wrapper-top">
+          <div class="section-career__left">
+            <div class="text-box">
+              <p>Предлагаем интересную достойно оплачиваемую работу, а также возможность профессионального развития и карьерного роста </p>
+            </div>
+            <div class="section-career__btn">
+              <a href="#" class="link-career btn-hover">
+                <span class="btn-hover-wrapper">
+                  <span class="text" data-text="карьера">карьера</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-career__content-down line-down">
+      <div class="container">
+        <div class="section-career__wrapper-down">
+          <div class="section-career__right">
+            <div class="text-box">
+              <p>Карьера в Группе «ЕЦМ» — это уверенный взгляд в будущее и условия для профессионального роста.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-career__decor">
+      <div class="container">
+        <span class="alert-line"></span>
+      </div>
+    </div>
+  </section>
+  <section class="section section-news light">
+    <div class="section-title line-down">
+      <div class="container">
+        <div class="section-title__wrapper">
+          <h2 class="section-title__title">новости</h2>
+          <p class="section-title__text"><span>Следите за новостями</span> в сфере маталлургии и промышленности</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-news__content line-down">
+      <div class="container">
+        <div class="section-news__wrapper">
+          <ul class="list-reset list-news">
+            <li>
+              <article class="card-news">
+                <h3 class="title">Коллектив «ЕЦМ» встречает профессиональный праздник</h3>
+                <a href="#" class="card-news__link">
+                  <span class="card-news__top">
+                    <span class="card-news__top-line">
+                      <span class="card-news__date"><time datetime="2025-11-12">12/11/2025</time></span>
+                      <span class="tag">новость</span>
+                    </span>
+                    <span class="card-news__title">Коллектив «ЕЦМ» встречает профессиональный праздник</span>
+                  </span>
+                  <span class="card-news__bottom">
+                    <span class="card-news__img">
+                      <img img-lazy data-src="img/card-news/1.jpg" alt="img">
+                    </span>
+                    <span class="card-news__arrow">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                        <use href="img/sprite.svg#cardArrowColor"></use>
+                      </svg>
+                    </span>
+                  </span>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="card-news">
+                <h3 class="title">Генеральный директор Группы Компаний «ЕЦМ» о главных итогах 2025 года</h3>
+                <a href="#" class="card-news__link">
+                  <span class="card-news__top">
+                    <span class="card-news__top-line">
+                      <span class="card-news__date"><time datetime="2025-11-12">12/11/2025</time></span>
+                      <span class="tag">новость</span>
+                    </span>
+                    <span class="card-news__title">Генеральный директор Группы Компаний «ЕЦМ» о главных итогах 2025 года</span>
+                  </span>
+                  <span class="card-news__bottom">
+                    <!-- <span class="card-news__img">
+                      <img img-lazy data-src="img/card-news/1.jpg" alt="img">
+                    </span> -->
+                    <span class="card-news__arrow">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                        <use href="img/sprite.svg#cardArrowColor"></use>
+                      </svg>
+                    </span>
+                  </span>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="card-news">
+                <h3 class="title">Глава администрации знакомится с «ЕЦМ»</h3>
+                <a href="#" class="card-news__link">
+                  <span class="card-news__top">
+                    <span class="card-news__top-line">
+                      <span class="card-news__date"><time datetime="2025-11-12">12/11/2025</time></span>
+                      <span class="tag">новость</span>
+                    </span>
+                    <span class="card-news__title">Глава администрации знакомится с «ЕЦМ»</span>
+                  </span>
+                  <span class="card-news__bottom">
+                    <span class="card-news__img">
+                      <img img-lazy data-src="img/card-news/2.jpg" alt="img">
+                    </span>
+                    <span class="card-news__arrow">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                        <use href="img/sprite.svg#cardArrowColor"></use>
+                      </svg>
+                    </span>
+                  </span>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="card-news">
+                <h3 class="title">Обновление в парке технического оборудования</h3>
+                <a href="#" class="card-news__link">
+                  <span class="card-news__top">
+                    <span class="card-news__top-line">
+                      <span class="card-news__date"><time datetime="2025-11-12">12/11/2025</time></span>
+                      <span class="tag">новость</span>
+                    </span>
+                    <span class="card-news__title">Обновление в парке технического оборудования</span>
+                  </span>
+                  <span class="card-news__bottom">
+                    <span class="card-news__img">
+                      <img img-lazy data-src="img/card-news/1.jpg" alt="img">
+                    </span>
+                    <span class="card-news__arrow">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none">
+                        <use href="img/sprite.svg#cardArrowColor"></use>
+                      </svg>
+                    </span>
+                  </span>
+                </a>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="section-news__plug">
+      <div class="container">
+        <div class="section-news__plug-wrapper">
+          <a href="#" class="link-news btn-hover">
+            <span class="btn-hover-wrapper">
+              <span class="text" data-text="все публикации">все публикации</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+  @@include('html/boxs/feedback.html')
+</main>
+@@include('html/boxs/footer.html')
+</body>
+</html>

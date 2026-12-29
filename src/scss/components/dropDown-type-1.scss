@@ -1,0 +1,113 @@
+.dropDown-type-1 {
+  position: relative;
+  width: 100%;
+  &.active {
+    .dropDown-type-1__btn {
+      svg {
+        transform: rotate(180deg);
+      }
+    }
+    .dropDown-type-1__list {
+      opacity: 1;
+      visibility: visible;
+      @media (max-width: 1100px) {
+        display: flex;
+      }
+    }
+  }
+  &__btn {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    justify-content: center;
+    min-height: 21px;
+    color: var(--white, #FFF);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    transition: color 0.3s ease-in-out;
+    @media (max-width: 1100px) {
+      min-height: 36px;
+      font-size: 28px;
+      width: 100%;
+      justify-content: space-between;
+    }
+    @media (max-width: 767px) {
+      min-height: 26px;
+      font-size: 20px;
+    }
+    svg {
+      transition: transform 0.3s ease-in-out;
+    }
+    & .svg {
+      padding-top: 2px;
+      display: flex;
+    } 
+    &:focus, &:focus-visible {
+      outline: none;
+    }
+    @media (min-width: 1001px) {
+      &:hover, &:focus-visible {
+        color: #BE1622;
+      }
+    }
+  }
+  &__list {
+    opacity: 0;
+    visibility: hidden;
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    min-width: 224px;
+    max-width: 289px;
+    padding: 20px 20px 32px 20px;
+    background-color: var(--white, #fff);
+    transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    @media (max-width: 1100px) {
+      display: none;
+      padding: 24px 22px 16px 22px;
+      position: static;
+      min-width: 100%;
+      max-width: 100%;
+      gap: 16px;
+      opacity: 1;
+      visibility: visible;
+      background-color: transparent;
+    }
+    @media (max-width: 767px) {
+      padding: 24px 20px 12px 20px;
+    }
+  }
+  &__link {
+    color: #333;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    white-space: nowrap;
+    transition: color 0.3s ease-in-out;
+    &:focus, &:focus-visible {
+      outline: none;
+    }
+    @media (min-width: 1001px) {
+      &:hover, &:focus-visible {
+        color: #BE1622;
+      }
+    }
+    @media (max-width: 1100px) {
+      font-size: 20px;
+      color: var(--white, #FFF);
+      white-space: wrap;
+      br {
+        display: none;
+      }
+    }
+    @media (max-width: 767px) {
+      font-size: 16px;
+    }
+  }
+}

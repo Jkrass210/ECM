@@ -1,0 +1,9 @@
+.section-device {
+  background-color: var(--black-bg, #1B1B1B);
+  &__wrapper {
+    padding-bottom: 90px;
+    @media (max-width: 1100px) {
+      padding-bottom: 80px;
+    }
+  }
+}

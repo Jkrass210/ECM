@@ -1,0 +1,46 @@
+.card-material {
+  display: flex;
+  min-height: 215px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px;
+  background-color: #202020;
+  @media (max-width: 1100px) {
+    padding: 20px 18px 19px 18px;
+  }
+  &__top {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  &__title {
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+    color: #FFF;
+  }
+  &__desc {
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 140%; /* 22.4px */
+    color: rgba(255, 255, 255, 0.8);
+  }
+  &__group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    align-items: center;
+    span {
+      padding: 4px 12px;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 140%;
+      background-color: #383838;
+      color: #FFF;
+    }
+  }
+}

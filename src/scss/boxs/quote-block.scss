@@ -1,0 +1,12 @@
+.quote-block {
+  background-color: #1B1B1B;
+  &__wrapper {
+    padding: 80px 32px 40px;
+    @media (max-width: 1100px) {
+      padding: 42px 30px 102px 30px;
+    }
+    @media (max-width: 767px) {
+      padding: 40px 12px 337px 12px;
+    }
+  }
+}

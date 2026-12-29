@@ -1,0 +1,67 @@
+.card-advantages {
+  padding: 20px 44px 28px 25px;
+  @media (max-width: 767px) {
+    padding: 28px 11px;
+  }
+  &__body {
+    min-height: 240px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
+    @media (max-width: 1100px) {
+      min-height: 180px;
+    }
+    @media (max-width: 767px) {
+      min-height: 128px;
+    }
+  }
+  &__img {
+    width: 60px;
+    height: 60px;
+    flex-shrink: 0;
+    @media (max-width: 1100px) {
+      width: 48px;
+      height: 48px;
+    }
+    @media (max-width: 767px) {
+      width: 40px;
+      height: 40px;
+    }
+    img {
+      width: 60px;
+      height: 60px;
+      flex-shrink: 0;
+      @media (max-width: 1100px) {
+        width: 48px;
+        height: 48px;
+      }
+      @media (max-width: 767px) {
+        width: 40px;
+        height: 40px;
+      }
+    }
+    &:has(.Load) {
+      img {
+        opacity: 0;
+      }
+    }
+    &:has(.Load--error) {
+      img {
+        opacity: 0;
+      }
+    }
+  }
+  &__title {
+    color: #333;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 110%;
+    letter-spacing: 0.48px;
+    text-transform: uppercase;
+    @media (max-width: 1100px) {
+      font-size: 18px;
+    }
+  }
+}

@@ -1,0 +1,254 @@
+html {
+  box-sizing: border-box;
+  height: 100%;
+  height: 100dvh;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+
+/** {
+  outline: 2px solid red;
+}*/
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: color 0.4s ease-in-out, background-color 0.4s ease-in-out, border-color 0.4s ease-in-out;
+}
+
+button {
+  transition: color 0.4s ease-in-out, background-color 0.4s ease-in-out, border-color 0.4s ease-in-out;
+}
+
+a:focus,a:focus-visible,button:focus,button:focus-visible,input:focus,input:focus-visible,textarea:focus,textarea:focus-visible {
+  outline: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  padding: 0;
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  line-height: 0;
+  min-width: 360px;
+  font-family: var(--font-family);
+  background-color: #FFF;
+  /* background-color: var(--black-bg, #1b1b1b); */
+}
+
+body > * {
+  line-height: normal;
+}
+body:has(.box-contacts-page) {
+  .section-title {
+    &__wrapper {
+      padding-top: 180px;
+      @media (max-width: 1100px) {
+        padding-top: 80px;
+      }
+      @media (max-width: 767px) {
+        padding-top: 82px;
+      }
+    }
+  }
+}
+picture {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.main {
+  flex: 1;
+  min-height: 0;
+}
+
+.main > :first-child {
+  padding-top: 123px;
+  @media (max-width: 1100px) {
+    padding-top: 80px;
+  }
+}
+
+.overlay {
+  position: fixed;
+  z-index: 3;
+  bottom: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  visibility: hidden;
+  background-color: #333c;
+  transition: visibility 0.4s ease-in-out, bottom 0.4s ease-in-out, opacity 0.4s ease-in-out, z-index 0.4s ease-in-out;
+}
+
+.overlay--active {
+  visibility: visible;
+  bottom: 0px;
+}
+
+.overflow-hidden {
+  overflow: hidden;
+}
+
+.list-reset {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.btn-reset {
+  padding: 0;
+  background-color: transparent;
+  cursor: pointer;
+  border: none;
+}
+
+.container {
+  max-width: 1181px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.container {
+  position: relative;
+  &::before {
+    pointer-events: none;
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 20px;
+    width: 1px;
+    height: 100%;
+    /* background-color: rgba(255, 255, 255, 0.10); */
+  }
+  &::after {
+    pointer-events: none;
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 20px;
+    width: 1px;
+    height: 100%;
+    /* background-color: rgba(255, 255, 255, 0.10); */
+  }
+}
+
+.dark .container {
+  &::before {
+    background-color: rgba(255, 255, 255, 0.10);
+  }
+  &::after {
+    background-color: rgba(255, 255, 255, 0.10);
+  }
+}
+.dark .text-box {
+  color: #FFF;
+}
+.light .container {
+  &::before {
+    background-color: #EBEBEB;
+  }
+  &::after {
+    background-color: #EBEBEB;
+  }
+}
+
+.line-top {
+  position: relative;
+  &::before {
+    pointer-events: none;
+    content: '';
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 1px;
+    /* background-color: rgba(255, 255, 255, 0.10); */
+  }
+}
+
+.line-down {
+  position: relative;
+  &::before {
+    pointer-events: none;
+    content: '';
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 1px;
+    /* background-color: rgba(255, 255, 255, 0.10); */
+  }
+}
+
+.dark .line-down, .dark .line-top {
+  &::before {
+    background-color: rgba(255, 255, 255, 0.10);
+  }
+}
+
+.light .line-down, .light .line-top {
+  &::before {
+    background-color: #EBEBEB;
+  }
+}
+
+.none {
+  display: none !important;
+}
+
+:root {
+  --font-family: "TTFirsNeue", sans-serif;
+  --second-family: "TTHoves", sans-serif;
+  --third-family: "Roboto", sans-serif;
+  --font3: "Kelson-Sans", sans-serif;
+  --font4: "HeliosExtC", sans-serif;
+  /* --font5: "Manrope", sans-serif; */
+  --font6: "Inter", sans-serif;
+}
+
+:root {
+	--primary: #bd1823;
+	--black-bg: #1b1b1b;
+	--white: #fff;
+	--gray-light-bg: #f8f8f8;
+	--line: #ebebeb;
+	--txt: #333;
+}
+
+.uppercase {
+  text-transform: uppercase;
+}
+
+.swiper-slide {
+  height: auto;
+  box-sizing: border-box;
+  article {
+    height: 100%;
+  }
+}
+
+.bg-dark {
+  background-color: var(--black-bg, #1B1B1B);
+}

@@ -1,0 +1,69 @@
+.card-swiper-main {
+  width: 100%;
+  height: 640px;
+  min-height: 640px;
+  max-height: 640px;
+  margin: 0 auto;
+  @media (max-width: 1100px) {
+    height: 450px;
+    min-height: 450px;
+    max-height: 450px;
+  }
+  @media (max-width: 767px) {
+    height: 240px;
+    min-height: 240px;
+    max-height: 240px;
+  }
+  img {
+    width: 100%;
+    height: 640px;
+    min-height: 640px;
+    max-height: 640px;
+    object-fit: cover;
+    @media (max-width: 1100px) {
+      height: 450px;
+      min-height: 450px;
+      max-height: 450px;
+    }
+    @media (max-width: 767px) {
+      height: 240px;
+      min-height: 240px;
+      max-height: 240px;
+    }
+  }
+  &:has(.Load) {
+    img {
+      opacity: 0;
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      top: calc(50% - 16px);
+      left: calc(50% - 16px);
+      width: 32px;
+      height: 32px;
+      border: 5px solid rgba(255, 255, 255, 0.705);
+      border-top-color: #BD1823;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+  }
+  &:has(.Load--error) {
+    background-color: #0a0808;
+    img {
+      opacity: 0;
+    }
+    /* &::before {
+      content: '';
+      position: absolute;
+      top: calc(50% - 16px);
+      left: calc(50% - 16px);
+      width: 32px;
+      height: 32px;
+      border: 5px solid rgba(255, 255, 255, 0.705);
+      border-top-color: #BD1823;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    } */
+  }
+}

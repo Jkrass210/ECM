@@ -1,0 +1,40 @@
+.list-info {
+  min-width: 173px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  &__title {
+    color: #FFF;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    text-transform: uppercase;
+  }
+  &__list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    @media (max-width: 1100px) {
+      gap: 16px;
+    }
+    li {
+      a {
+        color: #FFF;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        &:focus, &:focus-visible {
+          outline: none;
+        }
+        @media (min-width: 1001px) {
+          &:hover, &:focus-visible {
+            color: #BE1622;
+          }
+        }
+      }
+    }
+  }
+}

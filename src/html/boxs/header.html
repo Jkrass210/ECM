@@ -1,0 +1,156 @@
+<header class="header dark js-header">
+  <div class="header__line-top line-down">
+    <div class="container">
+      <div class="header-container">
+        @@include('../components/logo.html')
+
+        <div class="header__contacts">
+          <div class="contact-point">
+            <a class="contact-point__link mail" href="mailto:info@ecm.spb.ru" target="_blank">
+              <span class="svg">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <use href="img/sprite.svg#mail"></use>
+                </svg>
+              </span>
+              <span class="text">info@ecm.spb.ru</span>
+            </a>
+          </div>
+
+          <div class="contact-point">
+            <a class="contact-point__link phone" href="tel:+ 7 (499) 490-21-13" target="_blank">
+              <span class="svg">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <use href="img/sprite.svg#phone"></use>
+                </svg>
+              </span>
+              <span class="text">+ 7 (499) 490-21-13</span>
+            </a>
+          </div>
+
+          <button class="btn-reset btn-main-order btn-hover js-open-modal" data-modal="feedback-modal">
+            <span class="btn-hover-wrapper">
+              <span class="text" data-text="Оставить заявку">Оставить заявку</span>
+            </span>
+          </button>
+
+          <button class="btn-reset btn-burger js-burger-btn">
+            <span class="burger-svg">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <use href="img/sprite.svg#burger"></use>
+              </svg>
+            </span>
+            <span class="close-svg">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <use href="img/sprite.svg#close"></use>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="header__line-bottom line-down js-burger-menu">
+    <div class="container">
+      <div class="header-container-menu">
+        <nav class="top-menu">
+          <ul class="top-menu__list list-reset">
+            <li>
+              <div class="dropDown-type-1">
+                <button class="dropDown-type-1__btn btn-reset">
+                  <span class="text">О компании</span>
+                  <span class="svg">
+                    <svg width="13" height="8" viewBox="0 0 13 8" fill="none">
+                      <use href="img/sprite.svg#arrow"></use>
+                    </svg>
+                  </span>
+                </button>
+                <div class="dropDown-type-1__list">
+                  <a class="dropDown-type-1__link" href="#">О компании</a>
+                  <a class="dropDown-type-1__link" href="#">Производство</a>
+                  <a class="dropDown-type-1__link" href="#">Карьера</a>
+                  <a class="dropDown-type-1__link" href="#">Устойчивое развитие</a>
+                  <a class="dropDown-type-1__link" href="#">Сертификаты</a>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="dropDown-type-1">
+                <button class="dropDown-type-1__btn btn-reset">
+                  <span class="text">Услуги</span>
+                  <span class="svg">
+                    <svg width="13" height="8" viewBox="0 0 13 8" fill="none">
+                      <use href="img/sprite.svg#arrow"></use>
+                    </svg>
+                  </span>
+                </button>
+                <div class="dropDown-type-1__list">
+                  <a class="dropDown-type-1__link" href="#">Все услуги</a>
+                  <a class="dropDown-type-1__link" href="#">Фрезерные работы</a>
+                  <a class="dropDown-type-1__link" href="#">Токарные работы</a>
+                  <a class="dropDown-type-1__link" href="#">Лазерная резка</a>
+                  <a class="dropDown-type-1__link" href="#">Гибка металла</a>
+                  <a class="dropDown-type-1__link" href="#">Сварочные работы</a>
+                  <a class="dropDown-type-1__link" href="#">Термическая обработка</a>
+                  <a class="dropDown-type-1__link" href="#">Порошковая окраска</a>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#" class="link-header">Оборудование</a>
+            </li>
+            <li>
+              <div class="dropDown-type-1">
+                <button class="dropDown-type-1__btn btn-reset">
+                  <span class="text">Производим</span>
+                  <span class="svg">
+                    <svg width="13" height="8" viewBox="0 0 13 8" fill="none">
+                      <use href="img/sprite.svg#arrow"></use>
+                    </svg>
+                  </span>
+                </button>
+                <div class="dropDown-type-1__list">
+                  <a class="dropDown-type-1__link" href="#">Промышленные <br> комплектующие и детали</a>
+                  <a class="dropDown-type-1__link" href="#">Заготовки и полуфабрикаты</a>
+                  <a class="dropDown-type-1__link" href="#">Металлические конструкции</a>
+                  <a class="dropDown-type-1__link" href="#">Изделия широкого назначения</a>
+                  <a class="dropDown-type-1__link" href="#">Крупногабаритная продукция</a>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#" class="link-header">Публикации</a>
+            </li>
+            <li>
+              <a href="#" class="link-header">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+        
+        <div class="header__menu-contacts">
+          <div class="contact-point">
+            <a class="contact-point__link phone" href="tel:+ 7 (499) 490-21-13" target="_blank">
+              <span class="svg">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <use href="img/sprite.svg#phone"></use>
+                </svg>
+              </span>
+              <span class="text">+ 7 (499) 490-21-13</span>
+            </a>
+          </div>
+
+          <div class="contact-point">
+            <a class="contact-point__link mail" href="mailto:info@ecm.spb.ru" target="_blank">
+              <span class="svg">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <use href="img/sprite.svg#mail"></use>
+                </svg>
+              </span>
+              <span class="text">info@ecm.spb.ru</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>

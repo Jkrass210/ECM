@@ -1,0 +1,58 @@
+.card-process {
+  position: relative;
+  width: 100%;
+  padding: 31px 32px 36px 32px;
+  background-color: #F8F8F8;
+  border-top: 1px solid var(--line, #EBEBEB);
+  border-bottom: 1px solid var(--line, #EBEBEB);
+  @media (max-width: 1100px) {
+    padding: 30px 50px 32px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  &__top {
+    width: 645px;
+    max-width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    color: #333;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 110%;
+    
+    span {
+      font-weight: 500;
+    }
+  }
+  &__bottom {
+    position: absolute;
+    bottom: 14px;
+    right: 32px;
+    @media (max-width: 1100px) {
+      position: static;
+    }
+    .btn-red {
+      padding-left: 20px;
+      padding-right: 20px;
+      @media (max-width: 1100px) {
+        padding-left: 10px;
+        padding-right: 10px;
+        width: 242px;
+        max-width: 100%;
+      }
+    }
+  }
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 2px;
+    height: 100%;
+    background-color: #BE1622;
+  }
+}

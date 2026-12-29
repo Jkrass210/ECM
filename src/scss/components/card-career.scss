@@ -1,0 +1,27 @@
+.card-career {
+  min-height: 340px;
+  padding: 66px 20px 22px;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  gap: 28px;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: #202020;
+  @media (max-width: 1100px) {
+    min-height: 280px;
+    gap: 40px;
+    justify-content: start;
+  }
+  @media (max-width: 767px) {
+    min-height: 260px;
+    gap: 16px;
+  }
+  &__title {
+    color: #FFF;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 120%;
+  }
+}

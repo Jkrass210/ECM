@@ -1,0 +1,37 @@
+.section-type-1 {
+  background-color: var(--black-bg, #1B1B1B);
+  &__wrapper {
+    padding: 266px 0 32px;
+    @media (max-width: 1100px) {
+      padding: 195px 0 40px;
+    }
+    @media (max-width: 767px) {
+      padding: 206px 0 28px;
+    }
+  }
+  .section-line-title {
+    margin-bottom: 0;
+  }
+  &:has(.production-card) {
+    .section-line-title {
+      margin-bottom: 32px;
+      @media (max-width: 1100px) {
+        margin-bottom: 40px;
+      }
+      @media (max-width: 767px) {
+        margin-bottom: 28px;
+      }
+    }
+  }
+}
+.page-career {
+  .section-type-1__wrapper {
+    padding: 266px 0 43px;
+    @media (max-width: 1100px) {
+      padding: 195px 0 40px;
+    }
+    @media (max-width: 767px) {
+      padding: 206px 0 28px;
+    }
+  }
+}

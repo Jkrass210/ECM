@@ -1,0 +1,102 @@
+.box-video {
+  position: relative;
+  height: 809px;
+  max-height: 809px;
+  min-height: 809px;
+  overflow: hidden;
+  @media (max-width: 1100px) {
+    height: 500px;
+    max-height: 500px;
+    min-height: 500px;
+  }
+  @media (max-width: 767px) {
+    height: 240px;
+    max-height: 240px;
+    min-height: 240px;
+  }
+  &:has(.Load) {
+    img {
+      opacity: 0;
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      top: calc(50% - 16px);
+      left: calc(50% - 16px);
+      width: 32px;
+      height: 32px;
+      border: 5px solid rgba(255, 255, 255, 0.705);
+      border-top-color: #BD1823;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+  }
+  &:has(.Load--error) {
+    background-color: #0a0808;
+    img {
+      opacity: 0;
+    }
+    /* &::before {
+      content: '';
+      position: absolute;
+      top: calc(50% - 16px);
+      left: calc(50% - 16px);
+      width: 32px;
+      height: 32px;
+      border: 5px solid rgba(255, 255, 255, 0.705);
+      border-top-color: #BD1823;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    } */
+  }
+  img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 809px;
+    max-height: 809px;
+    min-height: 809px;
+    object-fit: cover;
+    @media (max-width: 1100px) {
+      height: 500px;
+      max-height: 500px;
+      min-height: 500px;
+    }
+    @media (max-width: 767px) {
+      height: 240px;
+      max-height: 240px;
+      min-height: 240px;
+    }
+  }
+  video {
+    display: none;
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 809px;
+    max-height: 809px;
+    min-height: 809px;
+    object-fit: cover;
+    @media (max-width: 1100px) {
+      height: 500px;
+      max-height: 500px;
+      min-height: 500px;
+    }
+    @media (max-width: 767px) {
+      height: 240px;
+      max-height: 240px;
+      min-height: 240px;
+    }
+    &.active {
+      display: block;
+    }
+  }
+  &:has(video.active) {
+    img {
+      display: none;
+    }
+    .btn-play {
+      display: none;
+    }
+  }
+}

@@ -1,0 +1,27 @@
+.send-reaction {
+  &-close {
+    display: none;
+  }
+  &__window {
+    display: flex;
+    width: 367px;
+    padding: 153px 55px 55px 54px;
+    justify-content: center;
+    align-items: center;
+    background-color: #FFF;
+    background-image: url('../img/send-reaction/ok.svg');
+    background-size: 80px;
+    background-repeat: no-repeat;
+    background-position: top 49px center;
+    p {
+      color: var(--txt, #333);
+      text-align: center;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      letter-spacing: 0.32px;
+      text-transform: uppercase;
+    }
+  }
+}

@@ -1,0 +1,110 @@
+.section-page-hero {
+  position: relative;
+  &.page-hero-darker {
+    .section-page-hero__img {
+      &::before {
+        background: linear-gradient(0deg, rgba(0, 0, 0, 0.40) 0%, rgba(0, 0, 0, 0.40) 100%);
+      }
+    }
+  }
+  &__img {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    width: 100%;
+    height: 100%;
+    background-color: var(--black-bg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    &::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      background: linear-gradient(0deg, rgba(0, 0, 0, 0.10) 0%, rgba(0, 0, 0, 0.10) 100%);
+    }
+    &:has(.Load) {
+      img {
+        opacity: 0;
+      }
+      /* &::before {
+        content: '';
+        position: absolute;
+        top: calc(50% - 16px);
+        left: calc(50% - 16px);
+        width: 32px;
+        height: 32px;
+        border: 5px solid rgba(255, 255, 255, 0.705);
+        border-top-color: #BD1823;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      } */
+    }
+    &:has(.Load--error) {
+      img {
+        opacity: 0;
+      }
+    }
+  }
+  &__wrapper {
+    min-height: 800px;
+    padding: 286px 125px 60px 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 90px;
+    @media (max-width: 1100px) {
+      min-height: 991px;
+      padding: 200px 56px 84px 30px;
+      gap: 20px;
+      justify-content: end;
+    }
+    @media (max-width: 767px) {
+      min-height: 610px;
+      padding: 180px 11px 60px 11px;
+    }
+  }
+  &__line-title {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    h1 {
+      color: var(--white, #FFF);
+      font-size: 64px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      letter-spacing: 1.28px;
+      text-transform: uppercase;
+      @media (max-width: 1100px) {
+        font-size: 40px;
+        letter-spacing: 0.8px;
+      }
+      @media (max-width: 767px) {
+        font-size: 26px;
+        letter-spacing: 0.52px;
+        overflow-wrap: anywhere;
+      }
+    }
+  }
+  &__line-desc {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    @media (max-width: 1100px) {
+      justify-content: start;
+    }
+    .text-box {
+      max-width: 420px;
+      @media (max-width: 1100px) {
+        max-width: 100%;
+      }
+    }
+  }
+}

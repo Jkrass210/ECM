@@ -1,0 +1,39 @@
+.text-box {
+  color: #333;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 140%;
+  > * {
+    margin-bottom: 16px;
+  }
+  > *:last-child {
+    margin-bottom: 0;
+  }
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    li {
+      color: var(--white, #FFF);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: 140%;
+      display: flex;
+      align-items: start;
+      gap: 8px;
+      &::before {
+        content: '/';
+        color: #BE1622;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: 140%;
+      }
+    }
+  }
+}

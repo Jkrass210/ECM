@@ -1,0 +1,35 @@
+.section-mission {
+  .section-title {
+    &__wrapper {
+      padding: 100px 32px 40px;
+      @media (max-width: 1100px) {
+        padding: 79px 30px 36px;
+      }
+      @media (max-width: 767px) {
+        padding: 80px 12px 28px;
+      }
+    }
+    &__text {
+      width: 960px;
+    }
+  }
+  &__wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: end;
+    @media (max-width: 1100px) {
+      justify-content: start;
+    }
+    .text-box {
+      width: 626px;
+      max-width: 100%;
+      padding: 32px 84px 100px 84px;
+      @media (max-width: 1100px) {
+        padding: 28px 30px 80px 30px;
+      }
+      @media (max-width: 767px) {
+        padding: 28px 12px 80px;
+      }
+    }
+  }
+}

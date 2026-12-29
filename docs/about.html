@@ -1,0 +1,780 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>о компании</title>
+  <!-- для оптимизации загрузки шрифтов против мигания текста-->
+  <link rel="preload" as="font" type="font/woff2" href="fonts/HeliosExtC-Regular.woff" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/Inter-Regular.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/Kelson-Sans-Bold.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/Kelson-Sans-Regular.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/Roboto-Bold.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/Roboto-Regular.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/TTFirsNeue-DemiBold.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/TTFirsNeue-Regular.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/TTFirsNeue-Medium.woff2" crossorigin>
+  <link rel="preload" as="font" type="font/woff2" href="fonts/TTHoves-Medium.woff2" crossorigin>
+  <!-- для оптимизации загрузки шрифтов против мигания текста -->
+  <link href="css/normalize.min.css?_v=20261022111318" rel="stylesheet">
+  <link href="css/swiper-bundle.min.css?_v=20261022111318" rel="stylesheet">
+  <link href="css/style.css?_v=20261022111318" rel="stylesheet">
+
+ <!-- <script>
+    window.addEventListener('load', function () {
+      document.body.classList.remove('loading');
+      document.getElementById('preloader').style.display = 'none';
+    });
+  </script> -->
+
+  <script src="https://api-maps.yandex.ru/2.1/?apikey=93db7d8d-d126-4f79-9f10-621804bddd7f&lang=ru_RU&_v=20261022111318"></script>
+  
+  <script src="js/jquery-3.7.1.min.js?_v=20261022111318" defer></script>
+  <script src="js/jquery.validate.min.js?_v=20261022111318" defer></script>
+  <script src="js/jquery.inputmask.min.js?_v=20261022111318" defer></script>
+  <script src="js/swiper-bundle.min.js?_v=20261022111318" defer></script>
+  <script src="js/fslightbox.js?_v=20261022111318" defer></script>
+  <script type="module" src="js/imgLazy.js?_v=20261022111318" defer></script>
+  <script type="module" src="js/main.js?_v=20261022111318"></script>
+  <!--<picture><source data-srcset="img/..." srcset="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" type="image/webp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="  img-lazy data-src="img/..." alt="..." ></picture>разметка для того чтобы картинка загружалась с оптимизацией только когда попадает в облость видимости при загрузке на img добавляется класс .Load при успехе удаляется при ошибке загрузки добаляется класс .load--error -->
+</head>
+
+<body>
+<header class="header dark js-header">
+  <div class="header__line-top line-down">
+    <div class="container">
+      <div class="header-container">
+        <div class="logo">
+  <a href="/" class="logo__link">
+    <img src="img/logo/logo.svg" alt="logo">
+  </a>
+</div>
+
+        <div class="header__contacts">
+          <div class="contact-point">
+            <a class="contact-point__link mail" href="mailto:info@ecm.spb.ru" target="_blank">
+              <span class="svg">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <use href="img/sprite.svg#mail"></use>
+                </svg>
+              </span>
+              <span class="text">info@ecm.spb.ru</span>
+            </a>
+          </div>
+
+          <div class="contact-point">
+            <a class="contact-point__link phone" href="tel:+ 7 (499) 490-21-13" target="_blank">
+              <span class="svg">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <use href="img/sprite.svg#phone"></use>
+                </svg>
+              </span>
+              <span class="text">+ 7 (499) 490-21-13</span>
+            </a>
+          </div>
+
+          <button class="btn-reset btn-main-order btn-hover js-open-modal" data-modal="feedback-modal">
+            <span class="btn-hover-wrapper">
+              <span class="text" data-text="Оставить заявку">Оставить заявку</span>
+            </span>
+          </button>
+
+          <button class="btn-reset btn-burger js-burger-btn">
+            <span class="burger-svg">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <use href="img/sprite.svg#burger"></use>
+              </svg>
+            </span>
+            <span class="close-svg">
+              <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <use href="img/sprite.svg#close"></use>
+              </svg>
+            </span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="header__line-bottom line-down js-burger-menu">
+    <div class="container">
+      <div class="header-container-menu">
+        <nav class="top-menu">
+          <ul class="top-menu__list list-reset">
+            <li>
+              <div class="dropDown-type-1">
+                <button class="dropDown-type-1__btn btn-reset">
+                  <span class="text">О компании</span>
+                  <span class="svg">
+                    <svg width="13" height="8" viewBox="0 0 13 8" fill="none">
+                      <use href="img/sprite.svg#arrow"></use>
+                    </svg>
+                  </span>
+                </button>
+                <div class="dropDown-type-1__list">
+                  <a class="dropDown-type-1__link" href="#">О компании</a>
+                  <a class="dropDown-type-1__link" href="#">Производство</a>
+                  <a class="dropDown-type-1__link" href="#">Карьера</a>
+                  <a class="dropDown-type-1__link" href="#">Устойчивое развитие</a>
+                  <a class="dropDown-type-1__link" href="#">Сертификаты</a>
+                </div>
+              </div>
+            </li>
+            <li>
+              <div class="dropDown-type-1">
+                <button class="dropDown-type-1__btn btn-reset">
+                  <span class="text">Услуги</span>
+                  <span class="svg">
+                    <svg width="13" height="8" viewBox="0 0 13 8" fill="none">
+                      <use href="img/sprite.svg#arrow"></use>
+                    </svg>
+                  </span>
+                </button>
+                <div class="dropDown-type-1__list">
+                  <a class="dropDown-type-1__link" href="#">Все услуги</a>
+                  <a class="dropDown-type-1__link" href="#">Фрезерные работы</a>
+                  <a class="dropDown-type-1__link" href="#">Токарные работы</a>
+                  <a class="dropDown-type-1__link" href="#">Лазерная резка</a>
+                  <a class="dropDown-type-1__link" href="#">Гибка металла</a>
+                  <a class="dropDown-type-1__link" href="#">Сварочные работы</a>
+                  <a class="dropDown-type-1__link" href="#">Термическая обработка</a>
+                  <a class="dropDown-type-1__link" href="#">Порошковая окраска</a>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#" class="link-header">Оборудование</a>
+            </li>
+            <li>
+              <div class="dropDown-type-1">
+                <button class="dropDown-type-1__btn btn-reset">
+                  <span class="text">Производим</span>
+                  <span class="svg">
+                    <svg width="13" height="8" viewBox="0 0 13 8" fill="none">
+                      <use href="img/sprite.svg#arrow"></use>
+                    </svg>
+                  </span>
+                </button>
+                <div class="dropDown-type-1__list">
+                  <a class="dropDown-type-1__link" href="#">Промышленные <br> комплектующие и детали</a>
+                  <a class="dropDown-type-1__link" href="#">Заготовки и полуфабрикаты</a>
+                  <a class="dropDown-type-1__link" href="#">Металлические конструкции</a>
+                  <a class="dropDown-type-1__link" href="#">Изделия широкого назначения</a>
+                  <a class="dropDown-type-1__link" href="#">Крупногабаритная продукция</a>
+                </div>
+              </div>
+            </li>
+            <li>
+              <a href="#" class="link-header">Публикации</a>
+            </li>
+            <li>
+              <a href="#" class="link-header">Контакты</a>
+            </li>
+          </ul>
+        </nav>
+        
+        <div class="header__menu-contacts">
+          <div class="contact-point">
+            <a class="contact-point__link phone" href="tel:+ 7 (499) 490-21-13" target="_blank">
+              <span class="svg">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <use href="img/sprite.svg#phone"></use>
+                </svg>
+              </span>
+              <span class="text">+ 7 (499) 490-21-13</span>
+            </a>
+          </div>
+
+          <div class="contact-point">
+            <a class="contact-point__link mail" href="mailto:info@ecm.spb.ru" target="_blank">
+              <span class="svg">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <use href="img/sprite.svg#mail"></use>
+                </svg>
+              </span>
+              <span class="text">info@ecm.spb.ru</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="main">
+  <div class="crumb">
+    <div class="container">
+      <div class="crumb__list">
+        <a href="/" class="crumb__item">Главная</a>
+        <span class="crumb__item">о компании</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="section-page-hero dark">
+    <div class="section-page-hero__img" style="background-image: url('img/section-page-hero/about.jpg');">
+      <img class="Load" img-lazy data-src="img/section-page-hero/about.gif" alt="gif">
+    </div>
+    <div class="section-page-hero__content">
+      <div class="container">
+        <div class="section-page-hero__wrapper">
+          <div class="section-page-hero__line-title">
+            <h1>Единый Центр <br> Металлообработки</h1>
+          </div>
+          <div class="section-page-hero__line-desc">
+            <div class="text-box">
+              <p>Решаем полный спектр задач по металлообработке: от механических работ до покраски и доставки.</p>
+              <p>Производим металлические изделия и детали по чертежам заказчика любой сложности.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-count light">
+    <div class="section-title line-down">
+      <div class="container">
+        <div class="section-title__wrapper">
+          <!-- <h2 class="section-title__title">О компании</h2> -->
+          <p class="section-title__text"><span>Надежный партнер</span> в&nbsp;сфере металлообработки и промышленного производства с 2012 года</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-count__content-top line-down">
+      <div class="container">
+        <div class="section-count__wrapper-top">
+          <div class="section-count__left"></div>
+          <div class="section-count__right">
+            <div class="text-box">
+              <p>Мы успешно реализуем проекты различной сложности, включая государственные заказы, демонстрируя высокий профессионализм и ответственность. В настоящее время ЕЦМ активно готовится к получению военной приемки, что позволит нам расширить горизонты деятельности и участвовать в стратегически важных отраслях.</p>
+              <p>Наша цель на ближайшее время – расширение спектра предлагаемых услуг и укрепление позиций в качестве ключевого подрядчика в высокотехнологичных сегментах промышленности.</p>
+              <p>Мы стремимся к постоянному развитию и совершенствованию, чтобы соответствовать самым высоким требованиям наших клиентов.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-count__content-down line-down">
+      <div class="container">
+        <div class="section-count__wrapper-down">
+          <div class="count js-count">
+            <article class="count__item js-count--item">
+              <div class="count__item-top">
+                <span class="count__item-top-number hidden js-count--number">15<i>лет</i></span>
+                <span class="count__item-top-number visible js-count--number-count">0<i>лет</i></span>
+              </div>
+              <div class="count__item-bottom">
+                <p class="count__item-bottom-text">производственного опыта</p>
+              </div>
+            </article>
+          
+            <article class="count__item js-count--item suffix">
+              <div class="count__item-top">
+                <span class="count__item-top-number hidden js-count--number">25<i>+</i></span>
+                <span class="count__item-top-number visible js-count--number-count">0<i>+</i></span>
+              </div>
+              <div class="count__item-bottom">
+                <p class="count__item-bottom-text">станков ЧПУ для различных задач</p>
+              </div>
+            </article>
+          
+            <article class="count__item js-count--item suffix">
+              <div class="count__item-top">
+                <span class="count__item-top-number hidden js-count--number">80<i>+</i></span>
+                <span class="count__item-top-number visible js-count--number-count">0<i>+</i></span>
+              </div>
+              <div class="count__item-bottom">
+                <p class="count__item-bottom-text">сотрудников в штате</p>
+              </div>
+            </article>
+          
+            <article class="count__item js-count--item">
+              <div class="count__item-top">
+                <span class="count__item-top-number hidden js-count--number">1800<i>м²</i></span>
+                <span class="count__item-top-number visible js-count--number-count">0<i>м²</i></span>
+              </div>
+              <div class="count__item-bottom">
+                <p class="count__item-bottom-text">производственной площади</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <div class="img-banner">
+     <!-- <picture><source data-srcset="img/img-banner/1.webp" srcset="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" type="image/webp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="  class="Load" img-lazy data-src="img/img-banner/1.jpg" alt="img"></picture> если изображение только одно используем этот вариант-->
+     <picture>
+      <source data-srcset="img/img-banner/1.webp" type="image/webp" media="(min-width: 1100px)">
+      <source data-srcset="img/img-banner/1.jpg" media="(min-width: 1100px)">
+      <source data-srcset="img/img-banner/1-1.webp" type="image/webp" media="(min-width: 767px)">
+      <source data-srcset="img/img-banner/1-1.jpg" media="(min-width: 767px)">
+      <source data-srcset="img/img-banner/1-2.webp" type="image/webp">
+      <img class="Load" img-lazy data-src="img/img-banner/1-2.jpg" alt="banner">
+    </picture>
+    <!-- если изображений 3 под каждое расширение экрана используем этот вариант который сейчас применен -->
+  </div>
+
+  <section class="section-mission light">
+    <div class="section-title line-down">
+      <div class="container">
+        <div class="section-title__wrapper">
+          <h2 class="section-title__title">миссия</h2>
+          <p class="section-title__text">Миссия нашей компании&nbsp;— <br> <span>делать хорошо, качественно</span> и для всех</p>
+        </div>
+      </div>
+    </div>
+    <div class="section-mission__content">
+      <div class="container">
+        <div class="section-mission__wrapper">
+          <div class="text-box">
+            <p>Мы убеждены, что не существует незначительных задач или неважных клиентов.</p>
+            <p>Независимо от масштаба, срочности или сложности проекта, мы гарантируем бескомпромиссное качество исполнения.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="quote-block dark">
+    <div class="container">
+      <div class="quote-block__wrapper">
+        <article class="quote">
+          <div class="quote__top">
+            <p>Довольный клиент приведет двоих. Недовольный — уведет троих! Это прописная истина. Поэтому мы дорожим Вашим отношением к нам и приветствуем долгосрочное и взаимовыгодное сотрудничество.</p>
+          </div>
+          <div class="quote__bottom">
+            <p>Мы всегда идем на встречу заказчику:</p>
+            <ul>
+              <li>Оперативно реагируем на запросы</li>
+              <li>Проводим экскурсии по нашему производству</li>
+              <li>Оперативно выполняем тестовые образцы</li>
+              <li>Поддерживаем на всех этапах – от идеи до реализации</li>
+            </ul>
+          </div>
+          <div class="quote__img">
+            <picture><source data-srcset="img/quote/p.webp" srcset="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII=" type="image/webp"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mNkYAAAAAYAAjCB0C8AAAAASUVORK5CYII="  class="Load" img-lazy data-src="img/quote/p.png" alt="img"></picture>
+          </div>
+          <div class="quote__name">
+            <h4>Иванов Игорь Владимирович</h4>
+            <p>Генеральный директор «ЕЦМ»</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+
+  <section class="section-advantages light">
+    <div class="container">
+      <div class="section-advantages__wrapper">
+        <div class="section-advantages__line-title">
+          <h2 class="section-advantages__title">преимущества</h2>
+          <div class="text-box">
+            <p>Производственные процессы в «ЕЦМ» отработаны годами. Мы делаем всё, чтобы наши клиенты получали лучшее</p>
+          </div>
+        </div>
+        <ul class="list-advantages list-reset">
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/1.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Широкий ассортимент</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/2.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Производство полного цикла</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/3.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Технологичное оборудование</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/4.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Безопасное производство</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/5.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Точные сроки</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/6.svg" alt="svg">
+                </div>
+
+                <h3 class="card-advantages__title">Продуманные логистические пути</h3>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <div class="feedback dark">
+  <div class="section-title line-down">
+    <div class="container">
+      <div class="section-title__wrapper">
+        <h2 class="section-title__title">обратная связь</h2>
+        <p class="section-title__text">Проведем консультацию, рассчитаем стоимость и ответим на все вопросы</p>
+      </div>
+    </div>
+  </div>
+  <div class="feedback__content line-down">
+    <div class="container">
+      <div class="feedback__wrapper">
+        <div class="feedback__left">
+          <div class="feedback__left-top">
+            <ul>
+              <li>Можем рассказать о технических аспектах</li>
+              <li>Индивидуально подходим к вашей задаче</li>
+              <li>Расскажем о всех вариантах оплаты и доставки</li>
+              <li>Посчитаем стоимость и сроки</li>
+            </ul>
+          </div>
+          <div class="feedback__left-down">
+            <span><i>30</i> минут</span>
+            <p>Свяжемся с вами в течение 30 минут</p>
+          </div>
+        </div>
+        <div class="feedback__right">
+          <div class="form-type-1">
+            <form action="#" class="js-form">
+              <div class="form-type-1__wrapper">
+                <div class="form-type-1__group-input">
+                  <label class="input-type-1">
+                    <input class="input-type-1__input" type="text" maxlength="70" placeholder=" ">
+                    <span class="placeholder">Ваше имя</span>
+                  </label>
+                  <label class="input-type-1">
+                    <input class="input-type-1__input js-phone-mask required required-phone" type="text" placeholder=" ">
+                    <span class="placeholder">Телефон<i>*</i></span>
+                  </label>
+                  <label class="input-type-1">
+                    <input class="input-type-1__input required required-mail" type="text" placeholder=" ">
+                    <span class="placeholder">E-mail<i>*</i></span>
+                  </label>
+                  <label class="textarea-type-1">
+                    <textarea class="textarea-type-1__text" maxlength="2000" placeholder="сообщение"></textarea>
+                  </label>
+                </div>
+                <div class="form-type-1__group-file">
+                  <div class="input-type-file">
+                    <label class="input-type-file__label">
+                      <input class="js-file js-file-doc js-file-one" type="file" name="files" multiple accept=".pdf,.jpg,.jpeg,.png">
+                      <span class="text">добавить файл</span>
+                    </label>
+                    <!-- <p class="input-type-file__desc">PDF, JPG, PNG до 5 МБ</p> -->
+                  </div>
+                </div>
+                <div class="form-type-1__group-checkbox">
+                  <label class="checkbox-type-1">
+                    <input class="checkbox-type-1__input required required-checkbox" type="checkbox">
+                    <span class="checkbox-type-1__icon"></span>
+                    <span class="checkbox-type-1__text">Нажимая на кнопку “Отправить”, вы даете <a href="#">согласие на обработку персональных данных</a>и ознакомлены с <a href="#">политикой конфиденциальности</a></span>
+                  </label>
+                </div>
+                <div class="form-type-1__group-bth">
+                  <button class="submit-btn btn-reset btn-hover" type="submit">
+                    <span class="btn-hover-wrapper">
+                      <span class="text" data-text="Отправить">Отправить</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="footer dark">
+  <div class="footer__top line-down">
+    <div class="container">
+      <div class="footer__top-container">
+        <div class="list-info">
+          <h4 class="list-info__title">Услуги</h4>
+          <ul class="list-reset list-info__list">
+            <li>
+              <a href="#">Фрезерные раборты</a>
+            </li>
+            <li>
+              <a href="#">Токарные работы</a>
+            </li>
+            <li>
+              <a href="#">Лазерная резка</a>
+            </li>
+            <li>
+              <a href="#">Сварочные работы</a>
+            </li>
+            <li>
+              <a href="#">Термическая обработка</a>
+            </li>
+            <li>
+              <a href="#">Термическая обработка</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="list-info">
+          <h4 class="list-info__title">компания</h4>
+          <ul class="list-reset list-info__list">
+            <li>
+              <a href="#">О компании</a>
+            </li>
+            <li>
+              <a href="#">Производство</a>
+            </li>
+            <li>
+              <a href="#">Карьера</a>
+            </li>
+            <li>
+              <a href="#">Устойчивое развитие</a>
+            </li>
+            <li>
+              <a href="#">Сертификаты</a>
+            </li>
+            <li>
+              <a href="#">Производим</a>
+            </li>
+            <li>
+              <a href="#">Новости</a>
+            </li>
+            <li>
+              <a href="#">Контакты</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="box-contacts">
+          <h4 class="box-contacts__title">Контакты</h4>
+          <ul class="list-reset box-contacts__list">
+            <li>
+              <div class="box-info">
+                <span class="name">Санкт-Петербург: <br> 195009, ул. Михайлова, д. 11В</span>
+                <a class="link phone" href="tel:+ 7 (812) 600-21-13">+ 7 (812) 600-21-13</a>
+              </div>
+            </li>
+            <li>
+              <div class="box-info">
+                <span class="name">Москва:</span>
+                <a class="link phone" href="tel:+ 7 (499) 490-21-13">+ 7 (499) 490-21-13</a>
+              </div>
+            </li>
+            <li>
+              <div class="box-info">
+                <span class="name">Производство и отдел продаж:</span>
+                <a class="link mail" href="mailto:info@ecm.spb.ru">info@ecm.spb.ru</a>
+              </div>
+            </li>
+            <li>
+              <div class="box-info">
+                <span class="name">Отдел закупок и снабжения:</span>
+                <a class="link mail" href="mailto:zakupki@omilon.ru">zakupki@omilon.ru</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="footer__line-bottom">
+    <div class="container">
+      <div class="footer__line-bottom-container">
+        <p>ООО «Единый Центр Металлообработки» 2026</p>
+        <a href="#" target="_blank">Политика конфиденциальности</a>
+        <a href="#" target="_blank">Политика обработки персональных данных</a>
+        <span>Made by_<a href="https://redkrab.ru/" target="_blank">RedKrab</a></span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="send-reaction">
+  <div class="modal__body">
+    <button class="send-reaction-close btn-reset btn-close js-close-modal" type="button"></button>
+    <div class="send-reaction__window">
+      <p>Спасибо за вашу заявку! <br> Мы уже начали работу <br> над ней.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="feedback-modal">
+  <div class="modal__body">
+    <button class="feedback-modal-close btn-reset  btn-close js-close-modal" type="button">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <use href="img/sprite.svg#close"></use>
+      </svg>
+    </button>
+    <div class="feedback-modal__window">
+      <div class="feedback dark">
+        <div class="section-title line-down">
+          <div class="container">
+            <div class="section-title__wrapper">
+              <h2 class="section-title__title">обратная связь</h2>
+              <p class="section-title__text">Проведем консультацию, рассчитаем стоимость и ответим на все вопросы</p>
+            </div>
+          </div>
+        </div>
+        <div class="feedback__content line-down">
+          <div class="container">
+            <div class="feedback__wrapper">
+              <div class="feedback__left">
+                <div class="feedback__left-top">
+                  <ul>
+                    <li>Можем рассказать о технических аспектах</li>
+                    <li>Индивидуально подходим к вашей задаче</li>
+                    <li>Расскажем о всех вариантах оплаты и доставки</li>
+                    <li>Посчитаем стоимость и сроки</li>
+                  </ul>
+                </div>
+                <div class="feedback__left-down">
+                  <span><i>30</i> минут</span>
+                  <p>Свяжемся с вами в течение 30 минут</p>
+                </div>
+              </div>
+              <div class="feedback__right">
+                <div class="form-type-1">
+                  <form action="#" class="js-form">
+                    <div class="form-type-1__wrapper">
+                      <div class="form-type-1__group-input">
+                        <label class="input-type-1">
+                          <input class="input-type-1__input" type="text" maxlength="70" placeholder=" ">
+                          <span class="placeholder">Ваше имя</span>
+                        </label>
+                        <label class="input-type-1">
+                          <input class="input-type-1__input js-phone-mask required required-phone" type="text" placeholder=" ">
+                          <span class="placeholder">Телефон<i>*</i></span>
+                        </label>
+                        <label class="input-type-1">
+                          <input class="input-type-1__input required required-mail" type="text" placeholder=" ">
+                          <span class="placeholder">E-mail<i>*</i></span>
+                        </label>
+                        <label class="textarea-type-1">
+                          <textarea class="textarea-type-1__text" maxlength="2000" placeholder="сообщение"></textarea>
+                        </label>
+                      </div>
+                      <div class="form-type-1__group-file">
+                        <div class="input-type-file">
+                          <label class="input-type-file__label">
+                            <input class="js-file js-file-doc js-file-one" type="file" name="files" multiple accept=".pdf,.jpg,.jpeg,.png">
+                            <span class="text">добавить файл</span>
+                          </label>
+                          <!-- <p class="input-type-file__desc">PDF, JPG, PNG до 5 МБ</p> -->
+                        </div>
+                      </div>
+                      <div class="form-type-1__group-checkbox">
+                        <label class="checkbox-type-1">
+                          <input class="checkbox-type-1__input required required-checkbox" type="checkbox">
+                          <span class="checkbox-type-1__icon"></span>
+                          <span class="checkbox-type-1__text">Нажимая на кнопку “Отправить”, вы даете <a href="#">согласие на обработку персональных данных</a>и ознакомлены с <a href="#">политикой конфиденциальности</a></span>
+                        </label>
+                      </div>
+                      <div class="form-type-1__group-bth">
+                        <button class="submit-btn btn-reset btn-hover" type="submit">
+                          <span class="btn-hover-wrapper">
+                            <span class="text" data-text="Отправить">Отправить</span>
+                          </span>
+                        </button>
+                      </div>
+                    </div>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="feedback__plug">
+          <div class="container"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal" id="request-callback">
+  <div class="modal__body">
+    <button class="request-callback-close btn-reset  btn-close js-close-modal" type="button">
+      <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+        <use href="img/sprite.svg#close"></use>
+      </svg>
+    </button>
+    <div class="request-callback__window">
+      <div class="request-callback__container">
+        <div class="request-callback__line-title">
+          <p>Заявка на обратный звонок</p>
+        </div>
+        <div class="form-type-2">
+          <form action="#" class="js-form">
+            <div class="form-type-2__wrapper">
+              <div class="form-type-2__group-input">
+                <label class="input-type-1">
+                  <input class="input-type-1__input" type="text" maxlength="70" placeholder=" ">
+                  <span class="placeholder">Ваше имя</span>
+                </label>
+                <label class="input-type-1">
+                  <input class="input-type-1__input js-phone-mask required required-phone" type="text" placeholder=" ">
+                  <span class="placeholder">Телефон<i>*</i></span>
+                </label>
+              </div>
+              <div class="form-type-2__group-checkbox">
+                <label class="checkbox-type-1">
+                  <input class="checkbox-type-1__input required required-checkbox" type="checkbox">
+                  <span class="checkbox-type-1__icon"></span>
+                  <span class="checkbox-type-1__text">Нажимая на кнопку “Отправить”, вы даете <a href="#">согласие на обработку персональных данных</a>и ознакомлены с <a href="#">политикой конфиденциальности</a></span>
+                </label>
+              </div>
+              <div class="form-type-2__group-bth">
+                <button class="submit-btn btn-reset btn-hover" type="submit">
+                  <span class="btn-hover-wrapper">
+                    <span class="text" data-text="Отправить">Отправить</span>
+                  </span>
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+
+  <symbol id="mail" width="20" height="20" viewBox="0 0 20 20" fill="none">
+    <path d="M3.33335 16.6667C2.87502 16.6667 2.4828 16.5036 2.15669 16.1775C1.83058 15.8514 1.66724 15.4589 1.66669 15V5C1.66669 4.54167 1.83002 4.14944 2.15669 3.82333C2.48335 3.49722 2.87558 3.33389 3.33335 3.33333H16.6667C17.125 3.33333 17.5175 3.49667 17.8442 3.82333C18.1709 4.15 18.3339 4.54222 18.3334 5V15C18.3334 15.4583 18.1703 15.8508 17.8442 16.1775C17.5181 16.5042 17.1256 16.6672 16.6667 16.6667H3.33335ZM10 10.8333L16.6667 6.66667V5L10 9.16667L3.33335 5V6.66667L10 10.8333Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="phone" width="20" height="20" viewBox="0 0 20 20" fill="none">
+    <path d="M5.51667 8.99167C6.71667 11.35 8.65 13.275 11.0083 14.4833L12.8417 12.65C13.0667 12.425 13.4 12.35 13.6917 12.45C14.625 12.7583 15.6333 12.925 16.6667 12.925C17.125 12.925 17.5 13.3 17.5 13.7583V16.6667C17.5 17.125 17.125 17.5 16.6667 17.5C8.84167 17.5 2.5 11.1583 2.5 3.33333C2.5 2.875 2.875 2.5 3.33333 2.5H6.25C6.70833 2.5 7.08333 2.875 7.08333 3.33333C7.08333 4.375 7.25 5.375 7.55833 6.30833C7.65 6.6 7.58333 6.925 7.35 7.15833L5.51667 8.99167Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="burger" width="32" height="32" viewBox="0 0 32 32" fill="none">
+    <path d="M4 16H28M4 8H28M4 24H28" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="close" width="32" height="32" viewBox="0 0 32 32" fill="none">
+    <path d="M8.53341 25.3333L6.66675 23.4667L14.1334 16L6.66675 8.53333L8.53341 6.66667L16.0001 14.1333L23.4667 6.66667L25.3334 8.53333L17.8667 16L25.3334 23.4667L23.4667 25.3333L16.0001 17.8667L8.53341 25.3333Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="arrow" width="13" height="8" viewBox="0 0 13 8" fill="none">
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M5.657 7.071L-3.87651e-06 1.414L1.414 -4.94551e-07L6.364 4.95L11.314 -6.18079e-08L12.728 1.414L7.071 7.071C6.88347 7.25847 6.62916 7.36379 6.364 7.36379C6.09883 7.36379 5.84452 7.25847 5.657 7.071Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="cardArrow" width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M0.883911 12.9167L12.5506 1.25M12.5506 12.9167V1.25H0.883911" stroke="#BE1622" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="cardArrowColor" width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M0.883911 12.9167L12.5506 1.25M12.5506 12.9167V1.25H0.883911" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="play" width="44" height="65" viewBox="0 0 44 65" fill="none">
+    <path d="M43.5 32.043L-3.01796e-06 64.0859L-2.1668e-07 2.86161e-05L43.5 32.043Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="cardDevice" width="14" height="14" viewBox="0 0 14 14" fill="none">
+    <path d="M0 14H14V0L0 14Z" fill="currentColor"/>
+  </symbol>
+
+  <symbol id="arrowNavPrev" width="28" height="28" viewBox="0 0 28 28" fill="none">
+    <path d="M22.2496 13.9999L5.75042 13.9999M14 5.75036L5.75042 13.9999L14 22.2495" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+
+  <symbol id="arrowNavNext" width="28" height="28" viewBox="0 0 28 28" fill="none">
+    <path d="M5.75042 14.0001H22.2496M14 22.2496L22.2496 14.0001L14 5.75049" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+  </symbol>
+
+</svg>

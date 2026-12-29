@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+@@include('html/components/head.html',{"title":"Контакты"})
+<body>
+@@include('html/boxs/header.html')
+<main class="main">
+  <div class="crumb">
+    <div class="container">
+      <div class="crumb__list">
+        <a href="/" class="crumb__item">Главная</a>
+        <span class="crumb__item">контакты</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="section-type-3 dark">
+    <div class="section-type-3__content line-down">
+      <div class="container">
+        <div class="section-type-3__top">
+          <h1 class="section-type-3__title">Контакты</h1>
+        </div>
+      </div>
+    </div>
+    <div class="section-type-3__content line-down">
+      <div class="container">
+        <div class="section-type-3__bottom">
+          <div class="box-contacts-page">
+            <div class="box-contacts-page__left">
+              <div class="box-contacts">
+                <ul class="list-reset box-contacts__list">
+                  <li>
+                    <div class="box-info">
+                      <span class="name">Санкт-Петербург: <br> 195009, ул. Михайлова, д. 11В</span>
+                      <a class="link phone" href="tel:+ 7 (812) 600-21-13">+ 7 (812) 600-21-13</a>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="box-info">
+                      <span class="name">Москва:</span>
+                      <a class="link phone" href="tel:+ 7 (499) 490-21-13">+ 7 (499) 490-21-13</a>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="box-info">
+                      <span class="name">Производство и отдел продаж:</span>
+                      <a class="link mail" href="mailto:info@ecm.spb.ru">info@ecm.spb.ru</a>
+                    </div>
+                  </li>
+                  <li>
+                    <div class="box-info">
+                      <span class="name">Отдел закупок и снабжения:</span>
+                      <a class="link mail" href="mailto:zakupki@omilon.ru">zakupki@omilon.ru</a>
+                    </div>
+                  </li>
+                </ul>
+              </div>
+            </div>
+            <div class="box-contacts-page__right">
+              <div id="map" class="map"></div>
+              <script>
+                ymaps.ready(init);
+                function init() {
+                  const isMobile = window.innerWidth <= 1000;
+                  const center = [59.955903, 30.364045];
+                  const iconSize = [27, 34];
+                  const iconOffset = isMobile
+                    ? [-13, -34]
+                    : [-13, -34];
+                  const map = new ymaps.Map("map", {
+                    center: center,
+                    zoom: 15,
+                    controls: []
+                  });
+                  map.behaviors.disable('scrollZoom');
+
+                  // Ч/б только у подложки — метка остаётся цветной
+                  const groundPane = map.panes.get('ground');
+                  if (groundPane) {
+                    groundPane.getElement().style.filter = 'grayscale(100%)';
+                  }
+
+                  const placemark = new ymaps.Placemark(
+                    center,
+                    {
+                      hintContent: "ул. Михайлова, д. 11В",
+                    },
+                    {
+                      iconLayout: 'default#image',
+                      iconImageHref: 'img/local/local.svg',
+                      iconImageSize: iconSize,
+                      iconImageOffset: iconOffset
+                    }
+                  );
+                  map.geoObjects.add(placemark);
+                }
+              </script>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  @@include('html/boxs/feedback.html')
+</main>
+@@include('html/boxs/footer.html')
+</body>
+</html>

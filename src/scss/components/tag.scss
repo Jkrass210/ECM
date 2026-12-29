@@ -1,0 +1,22 @@
+.tag {
+  height: 34px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  color: #333;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 0.28px;
+  text-transform: uppercase;
+  border: 1px solid #EBEBEB;
+  background-color: #F8F8F8;
+  &::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: #BE1622;
+  }
+}

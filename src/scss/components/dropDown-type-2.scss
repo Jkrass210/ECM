@@ -1,0 +1,111 @@
+.dropDown-type-2 {
+  position: relative;
+  &.active {
+    .dropDown-type-2__main-btn {
+      svg {
+        transform: rotate(180deg);
+      }
+    }
+    .dropDown-type-2__list {
+      opacity: 1;
+      visibility: visible;
+    }
+  }
+  @media (max-width: 767px) {
+    width: 100%;
+  }
+  &__main-btn {
+    display: none;
+    @media (max-width: 767px) {
+      position: relative;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 30px;
+      width: 100%;
+      padding: 16px;
+      color: var(--white, #FFF);
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      letter-spacing: 0.28px;
+      text-transform: uppercase;
+      border: 1px solid rgba(255, 255, 255, 0.30);
+      background-color: #3B3B3B;
+      .text {
+        text-align: start;
+        display: -webkit-box;
+        -webkit-line-clamp: 1;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      svg {
+        transition: transform 0.4s ease-in-out;
+      }
+    }
+  }
+  &__list {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    @media (max-width: 767px) {
+      opacity: 0;
+      visibility: hidden;
+      position: absolute;
+      top: calc(100% - (16px + 17px));
+      width: 100%;
+      z-index: 2;
+      padding: 16px;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+      border: 1px solid rgba(255, 255, 255, 0.30);
+      background-color: #3B3B3B;
+      transition: opacity 0.3s ease-in-out, visibility 0.3s ease-in-out;
+    }
+  }
+  &__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.30);
+    color: var(--white, #FFF);
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.28px;
+    text-transform: uppercase;
+    .text {
+      text-align: start;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    @media (max-width: 767px) {
+      width: 100%;
+      padding: 0;
+      border: none;
+      justify-content: start;
+      order: 1;
+    }
+    &.active {
+      background-color: rgba(255, 255, 255, 0.30);
+      @media (max-width: 767px) {
+        order: -1;
+        background-color: transparent;
+      }
+    }
+    @media (min-width: 768px) {
+      &:hover, &:focus-visible {
+        background-color: rgba(255, 255, 255, 0.30);
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+.table-example {
+  display: flex;
+  flex-direction: column;
+  &__line {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 8px 0;
+    border-top: 1px solid var(--line, #EBEBEB);
+    .name {
+      color: var(--txt, #333);
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      max-width: calc(50% - 15px);
+    }
+    .value {
+      color: var(--txt, #333);
+      text-align: right;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      max-width: calc(50% - 15px);
+    }
+  }
+}

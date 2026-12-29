@@ -1,0 +1,201 @@
+.section-career {
+  position: relative;
+  background-color: var(--black-bg);
+  @media (max-width: 767px) {
+    display: flex;
+    flex-direction: column;
+  }
+  .box-banner-video {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.2s ease;
+    }
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.2s ease;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 0.2s ease;
+    }
+    &.load {
+      video {
+        opacity: 0;
+      }
+      iframe {
+        opacity: 0;
+      }
+      &::before {
+        content: '';
+        z-index: 2;
+        position: absolute;
+        top: calc(50% - 16px);
+        left: calc(50% - 16px);
+        width: 32px;
+        height: 32px;
+        border: 5px solid rgba(255, 255, 255, 0.705);
+        border-top-color: #BD1823;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+    }
+    &:has(.Load) {
+      img {
+        opacity: 0;
+      }
+      &::before {
+        content: '';
+        z-index: 0;
+        position: absolute;
+        top: calc(50% - 16px);
+        left: calc(50% - 16px);
+        width: 32px;
+        height: 32px;
+        border: 5px solid rgba(255, 255, 255, 0.705);
+        border-top-color: #BD1823;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+      }
+    }
+    &:has(.Load--error) {
+      img {
+        opacity: 0;
+      }
+    }
+    &::before {
+      content: '';
+      z-index: 0;
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      background: linear-gradient(180deg, rgba(0, 0, 0, 0.00) 50%, rgba(0, 0, 0, 0.40) 100%), linear-gradient(0deg, rgba(0, 0, 0, 0.40) 0%, rgba(0, 0, 0, 0.40) 100%);
+    }
+  }
+  .section-title {
+    position: relative;
+    &::before {
+      display: none;
+      @media (max-width: 767px) {
+        display: block;
+      }
+    }
+    @media (max-width: 767px) {
+      order: 1;
+    }
+    &__wrapper {
+      padding-top: 99px;
+      padding-bottom: 53px;
+      @media (max-width: 1100px) {
+        padding-top: 43px;
+        padding-bottom: 15px;
+      }
+      @media (max-width: 767px) {
+        padding-top: 39px;
+        padding-bottom: 20px;
+      }
+    }
+    &__text {
+      width: 510px;
+    }
+  }
+  &__content-top {
+    @media (max-width: 767px) {
+      order: 3;
+    }
+  }
+  &__wrapper-top {
+    display: flex;
+    justify-content: end;
+    @media (max-width: 1100px) {
+      padding-top: 15px;
+      padding-right: 75px;
+      padding-bottom: 24px;
+    }
+    @media (max-width: 767px) {
+      padding-top: 0px;
+      padding-right: 0px;
+      padding-bottom: 40px;
+    }
+    .text-box {
+      padding: 0 20px 40px 20px;
+      @media (max-width: 1100px) {
+        padding: 0;
+        padding-bottom: 31px;
+      }
+      @media (max-width: 767px) {
+        padding: 20px 12px 40px 12px;
+        width: calc(311px + 12px + 12px);
+      }
+    }
+  }
+  &__left {
+    width: 279px;
+    @media (max-width: 767px) {
+      width: 100%;
+    }
+  }
+  &__content-down {
+    &::before {
+      display: none;
+      @media (max-width: 767px) {
+        display: block;
+      }
+    }
+    @media (max-width: 767px) {
+      order: 2;
+    }
+  }
+  &__wrapper-down {
+    display: flex;
+    justify-content: start;
+    .text-box {
+      font-size: 20px;
+      padding: 55px 32px 98px 32px;
+      @media (max-width: 1100px) {
+        font-size: 16px;
+        padding: 20px 30px 48px 30px;
+      }
+      @media (max-width: 767px) {
+        font-size: 20px;
+        padding: 20px 12px 20px 12px;
+      }
+    }
+  }
+  &__right {
+    max-width: 100%;
+    width: calc(373px + 32px + 32px);
+  }
+  &__decor {
+    pointer-events: none;
+    position: absolute;
+    inset: 0;
+    @media (max-width: 1100px) {
+      display: none;
+    }
+    .container {
+      width: 100%;
+      height: 100%;
+    }
+    .alert-line {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      right: calc(279px + 20px);
+      height: 100%;
+      width: 1px;
+      background-color: rgba(255, 255, 255, 0.15);
+    }
+  }
+}

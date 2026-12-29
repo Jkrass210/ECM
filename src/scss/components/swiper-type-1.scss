@@ -1,0 +1,39 @@
+.swiper-type-1 {
+  overflow: hidden;
+  @media (max-width: 767px) {
+    overflow: visible;
+  }
+  &.load {
+    position: relative;
+    &::before {
+      content: '';
+      position: absolute;
+      top: calc(50% - 16px);
+      left: calc(50% - 16px);
+      width: 32px;
+      height: 32px;
+      border: 5px solid rgba(190, 183, 183, 0.705);
+      border-top-color: #BD1823;
+      border-radius: 50%;
+      animation: spin 1s linear infinite;
+    }
+    .swiper-wrapper {
+      opacity: 0;
+    }
+    .swiper-nav-type-1 {
+      opacity: 0;
+    }
+  }
+  .swiper-nav-type-1 {
+    position: absolute;
+    right: 12px;
+    bottom: calc(100% + 40px);
+    @media (max-width: 1100px) {
+      right: 30px;
+      bottom: calc(100% + 20px);
+    }
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+}

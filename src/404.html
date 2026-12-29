@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ru">
+@@include('html/components/head.html',{"title":"Контакты"})
+<body>
+@@include('html/boxs/header.html')
+<main class="main">
+  <section class="page-error dark">
+    <div class="container">
+      <div class="page-error__content">
+        <div class="page-error__top">
+          <div class="page-error__img">
+            <img class="Load" img-lazy data-src="img/page-error/1.png" alt="img" >
+          </div>
+          <p>
+            Кажется что-то пошло не так...<br> Страница, которую вы запрашиваете не существует. Возможно она устарела, была удалена или введён неверный адрес в адресной строке.
+          </p>
+        </div>
+
+        <div class="page-error__bottom">
+          <a href="/" class="btn-reset btn-red btn-hover">
+            <span class="btn-hover-wrapper">
+              <span class="text" data-text="Перейти на главную">Перейти на главную</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+@@include('html/boxs/footer.html')
+</body>
+</html>

@@ -1,0 +1,101 @@
+.section-advantages {
+  &__wrapper {
+    display: flex;
+    @media (max-width: 1100px) {
+      flex-direction: column;
+    }
+  }
+  &__line-title {
+    padding: 180px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: calc(280 / 1142 * 100%);
+    border-right: 1px solid #EBEBEB;
+    @media (max-width: 1100px) {
+      width: 100%;
+      gap: 20px;
+      padding: 71px 30px 40px 30px;
+      border-right: none;
+      border-bottom: 1px solid #EBEBEB;
+    }
+    @media (max-width: 767px) {
+      position: relative;
+      border-bottom: none;
+      &::before {
+        content: '';
+        position: absolute;
+        left: -20px;
+        right: -20px;
+        bottom: 0;
+        height: 1px;
+        background-color: #EBEBEB;
+      }
+    }
+  }
+  &__title {
+    padding: 0 32px;
+    color: #333333CC;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.32px;
+    text-transform: uppercase;
+    @media (max-width: 1100px) {
+      padding: 0;
+      width: 469px;
+      max-width: 100%;
+    }
+  }
+  .text-box {
+    padding: 0 18px 0 32px;
+    @media (max-width: 1100px) {
+      padding: 0;
+      width: 469px;
+      max-width: 100%;
+    }
+  }
+  &.type-1 {
+    .section-advantages__wrapper {
+      border-top: 1px solid #EBEBEB;
+      @media (max-width: 1100px) {
+        border-top: none;
+      }
+    }
+    .section-advantages__line-title {
+      padding: 29px 0 101px;
+      @media (max-width: 1100px) {
+        padding: 60px 30px 40px 30px;
+      }
+      @media (max-width: 767px) {
+        padding: 30px 13px 40px 13px;
+      }
+    }
+    .list-advantages::before {
+      top: calc(50% + -32px);
+      @media (max-width: 1100px) {
+        display: none;
+      }
+    }
+    .list-advantages li:nth-child(-n+3) .card-advantages {
+      padding-top: 29px;
+    }
+    .list-advantages li:nth-last-child(-n+3) .card-advantages {
+      padding-bottom: 101px;
+      @media (max-width: 1100px) {
+        padding-bottom: 28px;
+      }
+    }
+    .list-advantages li:last-child .card-advantages {
+      @media (max-width: 767px) {
+        padding-bottom: 60px;
+      }
+    }
+    .card-advantages {
+      @media (max-width: 1100px) {
+        border: 1px solid #EBEBEB;
+      }
+    }
+  }
+}

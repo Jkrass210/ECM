@@ -1,0 +1,30 @@
+.section-type-2 {
+  background-color: #1B1B1B;
+  &__top {
+    padding: 266px 32px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+    @media (max-width: 1100px) {
+      padding: 195px 30px 30px;
+    }
+    @media (max-width: 767px) {
+      padding: 206px 12px 20px;
+    }
+  }
+  &__title {
+    width: 820px;
+    max-width: 100%;
+    color: #FFF;
+    font-size: 40px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+    @media (max-width: 767px) {
+      font-size: 26px;
+      letter-spacing: 0.52px;
+    }
+  }
+}

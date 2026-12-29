@@ -1,0 +1,10 @@
+.group-info {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 60px;
+  @media (max-width: 767px) {
+    gap: 20px;
+    justify-content: space-between;
+  }
+}

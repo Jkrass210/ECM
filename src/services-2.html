@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="ru">
+@@include('html/components/head.html',{"title":"услуги-2"})
+<body>
+@@include('html/boxs/header.html')
+<main class="main">
+  <div class="crumb">
+    <div class="container">
+      <div class="crumb__list">
+        <a href="/" class="crumb__item">Главная</a>
+        <a href="/" class="crumb__item">услуги</a>
+        <span class="crumb__item">фрезерные работы</span>
+      </div>
+    </div>
+  </div>
+
+  <section class="section section-hero hero-type-1 dark" style="background-image: url('img/section-page-hero/production.jpg');">
+    <!-- на блок js-banner-video для загруженного своего видео добавляем атрибут data-video-local (data-video-local="video/video.mp4") для видео со стороннего ресурса data-video -->
+    <div class="box-banner-video js-banner-video">
+      <!-- видео грузится когда блок на экране -->
+      <picture>
+        <source data-srcset="img/section-page-hero/production.webp" type="image/webp" media="(min-width: 1100px)">
+        <source data-srcset="img/section-page-hero/production.jpg" media="(min-width: 1100px)">
+        <source data-srcset="img/section-page-hero/production1.webp" type="image/webp" media="(min-width: 767px)">
+        <source data-srcset="img/section-page-hero/production1.jpg" media="(min-width: 767px)">
+        <source data-srcset="img/section-page-hero/production2.webp" type="image/webp">
+        <img class="Load" img-lazy data-src="img/section-page-hero/production2.jpg" alt="Производство">
+      </picture>
+    </div>
+    <div class="section-hero__content">
+      <div class="section-hero__content-top">
+        <div class="container">
+          <span class="alert-line"></span>
+        </div>
+      </div>
+      
+      <div class="section-hero__content-bottom line-top">
+        <div class="container">
+          <div class="section-hero__wrapper">
+            <div class="section-hero__title">
+              <h1>Фрезерные работы <br> по металлу</h1>
+              <span class="price">от 1500 ₽/час</span>
+            </div>
+            <div class="section-hero__text">
+              <div class="text-box">
+                <ul>
+                  <li>Серийное производство</li>
+                  <li>Соблюдение ГОСТов</li>
+                  <li>ОТК на каждом этапе</li>
+                  <li>Точность  до 0,05 мм</li>
+                  <li>Работаем по чертежам</li>
+                  <li>Изготовление по эскизам</li>
+                </ul>
+              </div>
+            </div>
+            <div class="hero-type-1__group-btn">
+              <button class="btn-reset btn-red btn-hover">
+                <span class="btn-hover-wrapper">
+                  <span class="text" data-text="прикрепить чертёж">прикрепить чертёж</span>
+                </span>
+              </button>
+
+              <button class="btn-reset btn-white btn-hover js-open-modal" data-modal="request-callback">
+                <span class="btn-hover-wrapper">
+                  <span class="text" data-text="Заказать звонок">Заказать звонок</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-service-selection light">
+    <div class="container">
+      <div class="section-service-selection__wrapper">
+        <div class="section-service-selection__line">
+          <ul class="list-reset list-service-selection">
+            <li>
+              <a href="#" class="link-service">
+                <span class="text">Алюминий</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="link-service">
+                <span class="text">Сталь</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="link-service">
+                <span class="text">Латунь</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="link-service">
+                <span class="text">бронза</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="link-service">
+                <span class="text">медь</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="link-service">
+                <span class="text">титан</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="link-service">
+                <span class="text">Цветные металлы</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-example light">
+    <div class="container">
+      <div class="section-example__wrapper">
+        <div class="section-example__line-title">
+          <h2 class="section-example__title">примеры работ</h2>
+        </div>
+        <div class="section-example__box-swiper">
+          <div class="swiper-type-1 load swiper-container">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <article class="card-example">
+                  <div class="card-example__img">
+                    <img class="Load" img-lazy data-src="img/card-example/1.png" alt="img">
+                  </div>
+                  <div class="card-example__info">
+                    <dev class="card-example__title">Корпус узла для вертолётной ффыввфыа фафыафы ыфафыа трансмиссии</dev>
+                    <div class="table-example">
+                      <div class="table-example__line">
+                        <span class="name">Материал</span>
+                        <span class="value">ВТ6</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Тираж</span>
+                        <span class="value">500 шт./мес</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Допуск</span>
+                        <span class="value">±0,01 мм</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Срок</span>
+                        <span class="value">14 дней</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article class="card-example">
+                  <div class="card-example__img">
+                    <img class="Load" img-lazy data-src="img/card-example/1.png" alt="img">
+                  </div>
+                  <div class="card-example__info">
+                    <div class="card-example__title">Корпус блока обработки сигналов базовой станции</div>
+                    <div class="table-example">
+                      <div class="table-example__line">
+                        <span class="name">Материал</span>
+                        <span class="value">ВТ6</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Тираж</span>
+                        <span class="value">500 шт./мес</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Допуск</span>
+                        <span class="value">±0,01 мм</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Срок</span>
+                        <span class="value">14 дней</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article class="card-example">
+                  <div class="card-example__img">
+                    <img class="Load" img-lazy data-src="img/card-example/1.png" alt="img">
+                  </div>
+                  <div class="card-example__info">
+                    <div class="card-example__title">Корпус для поездов Multiple Router</div>
+                    <div class="table-example">
+                      <div class="table-example__line">
+                        <span class="name">Материал</span>
+                        <span class="value">ВТ6</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Тираж</span>
+                        <span class="value">500 шт./мес</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Допуск</span>
+                        <span class="value">±0,01 мм</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Срок</span>
+                        <span class="value">14 дней</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article class="card-example">
+                  <div class="card-example__img">
+                    <img class="Load" img-lazy data-src="img/card-example/1.png" alt="img">
+                  </div>
+                  <div class="card-example__info">
+                    <div class="card-example__title">Корпус</div>
+                    <div class="table-example">
+                      <div class="table-example__line">
+                        <span class="name">Материал</span>
+                        <span class="value">ВТ6</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Допуск</span>
+                        <span class="value">±0,01 мм</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Срок</span>
+                        <span class="value">14 дней</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="swiper-slide">
+                <article class="card-example">
+                  <div class="card-example__img">
+                    <img class="Load" img-lazy data-src="img/card-example/1.png" alt="img">
+                  </div>
+                  <div class="card-example__info">
+                    <div class="card-example__title">Корпус</div>
+                    <div class="table-example">
+                      <div class="table-example__line">
+                        <span class="name">Материал</span>
+                        <span class="value">ВТ6</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Допуск</span>
+                        <span class="value">±0,01 мм</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Срок</span>
+                        <span class="value">14 дней</span>
+                      </div>
+                      <div class="table-example__line">
+                        <span class="name">Срок</span>
+                        <span class="value">14 дней</span>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <div class="swiper-nav-type-1">
+              <button class="btn-reset swiper-nav-type-1-btn --prev">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <use href="img/sprite.svg#arrowNavPrev"></use>
+                </svg>
+              </button>
+              <button class="btn-reset swiper-nav-type-1-btn --next">
+                <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                  <use href="img/sprite.svg#arrowNavNext"></use>
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-step service-step dark">
+    <div class="container">
+      <div class="section-step__wrapper">
+        <div class="section-step__line-title">
+          <h2 class="section-step__title">Технологический процесс под серийное производство</h2>
+        </div>
+        <ul class="list-step list-reset">
+          <li>
+            <article class="card-step js-card-hover-video--trigger"> <!-- если в карточке есть видео, то блок card-step__img не добавляем. если видео нет, то добавлякм блок card-step__img -->
+              <a href="#" class="card-step__link">
+                <span class="card-step__info">
+                  <span class="card-step__title">Проработка КД</span>
+                  <span class="card-step__desc">Анализ технологичности, расчёт допусков, согласование маршрута</span>
+                </span>
+                <!-- <span class="card-step__video js-card-hover-video" data-video-local="video/video.mp4"></span> -->
+                <span class="card-step__img">
+                  <img class="Load" img-lazy data-src="img/card-step/1.png" alt="img">
+                </span>
+              </a>
+            </article>
+          </li>
+          <li>
+            <article class="card-step js-card-hover-video--trigger">
+              <a href="#" class="card-step__link">
+                <span class="card-step__info">
+                  <span class="card-step__title">Подготовка УП</span>
+                  <span class="card-step__desc">Верификация в симуляции, подбор инструмента, расчёт стойкости</span>
+                </span>
+                <span class="card-step__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <!-- <span class="card-step__img">
+                  <img class="Load" img-lazy data-src="img/card-step/1.png" alt="img">
+                </span> -->
+              </a>
+            </article>
+          </li>
+          <li>
+            <article class="card-step js-card-hover-video--trigger">
+              <a href="#" class="card-step__link">
+                <span class="card-step__info">
+                  <span class="card-step__title">Серийное фрезерование</span>
+                  <span class="card-step__desc">Работа на станках LEADWELL T-6A/T-7A</span>
+                </span>
+                <span class="card-step__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <!-- <span class="card-step__img">
+                  <img class="Load" img-lazy data-src="img/card-step/1.png" alt="img">
+                </span> -->
+              </a>
+            </article>
+          </li>
+          <li>
+            <article class="card-step js-card-hover-video--trigger">
+              <a href="#" class="card-step__link">
+                <span class="card-step__info">
+                  <span class="card-step__title">Контроль и упаковка</span>
+                  <span class="card-step__desc">ОТК, КИМ, маркировка, упаковка по ТЗ</span>
+                </span>
+                <span class="card-step__video js-card-hover-video" data-video-local="video/video.mp4"></span>
+                <!-- <span class="card-step__img">
+                  <img class="Load" img-lazy data-src="img/card-step/1.png" alt="img">
+                </span> -->
+              </a>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-device dark">
+    <div class="container">
+      <div class="section-device__wrapper">
+        <div class="section-min-title-line">
+          <h2>Оборудование</h2>
+        </div>
+        <div class="section-device__card-group">
+          <ul class="list-reset list-catalog">
+            <li>
+              <article class="card-device">
+                <a href="#" class="card-device__link">
+                  <span class="card-device__img">
+                    <img class="Load" img-lazy data-src="img/card-device/2.png" alt="LEADWELL T-6A">
+                  </span>
+                  <span class="card-device__info">
+                    <span class="card-device__line-title">
+                      <span class="name">LEADWELL T-6A</span>
+                    </span>
+                    <span class="table-example">
+                      <span class="table-example__line">
+                        <span class="name">Повторяемость</span>
+                        <span class="value">±0,003 мм</span>
+                      </span>
+                      <span class="table-example__line">
+                        <span class="name">Шпиндель</span>
+                        <span class="value">12 000 об/мин</span>
+                      </span>
+                      <span class="table-example__line">
+                        <span class="name">АСИ</span>
+                        <span class="value">24 инструмента</span>
+                      </span>
+                    </span>
+                  </span>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="card-device">
+                <a href="#" class="card-device__link">
+                  <span class="card-device__img">
+                    <img class="Load" img-lazy data-src="img/card-device/1.png" alt="LEADWELL T-7A">
+                  </span>
+                  <span class="card-device__info">
+                    <span class="card-device__line-title">
+                      <span class="name">LEADWELL T-7A</span>
+                    </span>
+                    <span class="table-example">
+                      <span class="table-example__line">
+                        <span class="name">Повторяемость</span>
+                        <span class="value">±0,003 мм</span>
+                      </span>
+                      <span class="table-example__line">
+                        <span class="name">Шпиндель</span>
+                        <span class="value">12 000 об/мин</span>
+                      </span>
+                      <span class="table-example__line">
+                        <span class="name">АСИ</span>
+                        <span class="value">24 инструмента</span>
+                      </span>
+                    </span>
+                  </span>
+                </a>
+              </article>
+            </li>
+            <li>
+              <article class="card-device">
+                <a href="#" class="card-device__link">
+                  <span class="card-device__img">
+                    <img class="Load" img-lazy data-src="img/card-device/1.png" alt="LEADWELL T-6i">
+                  </span>
+                  <span class="card-device__info">
+                    <span class="card-device__line-title">
+                      <span class="name">LEADWELL T-6i</span>
+                    </span>
+                    <span class="table-example">
+                      <span class="table-example__line">
+                        <span class="name">Повторяемость</span>
+                        <span class="value">±0,003 мм</span>
+                      </span>
+                      <span class="table-example__line">
+                        <span class="name">Шпиндель</span>
+                        <span class="value">12 000 об/мин</span>
+                      </span>
+                      <span class="table-example__line">
+                        <span class="name">АСИ</span>
+                        <span class="value">24 инструмента</span>
+                      </span>
+                    </span>
+                  </span>
+                </a>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-accuracy dark bg-dark">
+    <div class="container">
+      <div class="section-accuracy__wrapper">
+        <div class="section-min-title-line">
+          <h2>Геометрия и точность</h2>
+        </div>
+
+        <div class="section-accuracy__card-group">
+          <ul class="list-reset list-accuracy">
+            <li>
+              <article class="card-accuracy">
+                <div class="card-accuracy__info">
+                  <span class="card-accuracy__size">1100x650x600 мм</span>
+                  <span class="card-accuracy__desc">максимальные габариты <br> X / Y / Z</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-accuracy">
+                <div class="card-accuracy__info">
+                  <span class="card-accuracy__size">3- / 4-осевая обработка</span>
+                  <span class="card-accuracy__desc">с поворотным столом</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-accuracy">
+                <div class="card-accuracy__info">
+                  <span class="card-accuracy__size">Ra 1,6 vrv</span>
+                  <span class="card-accuracy__desc">шероховатость (чистовая обработка)</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-accuracy">
+                <div class="card-accuracy__info">
+                  <span class="card-accuracy__size">до 0,01 мм</span>
+                  <span class="card-accuracy__desc">точность позиционирования, IT7</span>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-materials dark bg-dark">
+    <div class="container">
+      <div class="section-materials__wrapper">
+        <div class="section-min-title-line">
+          <h2>Материалы</h2>
+        </div>
+
+        <div class="section-materials__card-group">
+          <ul class="list-reset list-materials">
+            <li>
+              <article class="card-material">
+                <div class="card-material__top">
+                  <div class="card-material__title">Конструкционные стали</div>
+                  <div class="card-material__desc">Хорошо поддаются обработке, минимальный износ инструмента</div>
+                </div>
+
+                <div class="card-material__group">
+                  <span>Ст3</span>
+                  <span>45</span>
+                  <span>40Х</span>
+                  <span>09Г2С</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-material">
+                <div class="card-material__top">
+                  <div class="card-material__title">Нержавеющие стали</div>
+                  <div class="card-material__desc">Требуют специальных режимов для предотвращения наклёпа</div>
+                </div>
+
+                <div class="card-material__group">
+                  <span>12Х18Н10Т</span>
+                  <span>AISI 304</span>
+                  <span>AISI 316</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-material">
+                <div class="card-material__top">
+                  <div class="card-material__title">Инструментальные стали </div>
+                  <div class="card-material__desc">Обрабатываются с применением износостойкого инструмента</div>
+                </div>
+
+                <div class="card-material__group">
+                  <span>Х12МФ</span>
+                  <span>Р6М5</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-material">
+                <div class="card-material__top">
+                  <div class="card-material__title">Алюминий и сплавы</div>
+                  <div class="card-material__desc">Высокая скорость резания, требуется качественный отвод стружки</div>
+                </div>
+
+                <div class="card-material__group">
+                  <span>АМг2</span>
+                  <span>АМг6</span>
+                  <span>Д16</span>
+                  <span>АК5М2</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-material">
+                <div class="card-material__top">
+                  <div class="card-material__title">Латунь и бронза</div>
+                  <div class="card-material__desc">Хорошо обрабатываются, дают качественную поверхность</div>
+                </div>
+
+                <div class="card-material__group">
+                  <span>Л63</span>
+                  <span>ЛС59</span>
+                  <span>БрАЖ9-4</span>
+                </div>
+              </article>
+            </li>
+            <li>
+              <article class="card-material">
+                <div class="card-material__top">
+                  <div class="card-material__title">Титан и сплавы</div>
+                  <div class="card-material__desc">Требуют специальных режимов и инструмента</div>
+                </div>
+
+                <div class="card-material__group">
+                  <span>ВТ1-0</span>
+                  <span>ВТ6</span>
+                  <span>ОТ4</span>
+                </div>
+              </article>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-types dark bg-dark">
+    <div class="container">
+      <div class="section-types__wrapper">
+        <div class="section-min-title-line">
+          <h2>Виды фрезерных работ</h2>
+        </div>
+
+        <div class="section-types__info">
+          <ul>
+            <li>
+              Плоскостное (торцевое) фрезерование для обработки плоских и прямых поверхностей.
+            </li>
+            <li>
+              Периферийное (продольное/поперечное) фрезерование для крупных заготовок.
+            </li>
+            <li>
+              Концевое фрезерование для создания пазов, карманов и контуров.
+            </li>
+            <li>
+              Прорезание пазов и создание шпоночных и Т-образных пазов.
+            </li>
+            <li>
+              Зенкование/зенкерование/развёртывание на фрезерном центре.
+            </li>
+            <li>
+              Нарезание резьбы фрезой (thread milling).
+            </li>
+            <li>
+              2,5D / 3-осевая / 4-осевая / 5-осевая обработка.
+            </li>
+            <li>
+              Черновое и чистовое фрезерование (каскад, трокоида).
+            </li>
+            <li>
+              Копировально-контурное фрезерование для 3D-поверхностей.
+            </li>
+            <li>
+              Зубофрезерование для фрезерного формирования зубчатых колес.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-process light">
+    <div class="container">
+      <div class="section-process__wrapper">
+        <div class="section-min-title-line">
+          <h2>Стоимость работ</h2>
+        </div>
+
+        <div class="section-process__box-table">
+          <div class="swiper-table-price load swiper-container">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="table-price">
+                  <div class="table-price__line head">
+                    <div class="table-price__cell">
+                      <span>Толщина</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span>Чёрная сталь</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span>Нержавеющая сталь</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span>Алюминий</span>
+                    </div>
+                  </div>
+                  <div class="table-price__line">
+                    <div class="table-price__cell">
+                      <span class="hide">Толщина</span>
+                      <span>5 мм</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Чёрная сталь</span>
+                      <span>от 550 ₽</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Нержавеющая сталь</span>
+                      <span>от 790 ₽</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Алюминий</span>
+                      <span>от 450 ₽</span>
+                    </div>
+                  </div>
+                  <div class="table-price__line">
+                    <div class="table-price__cell">
+                      <span class="hide">Толщина</span>
+                      <span>10 мм</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Чёрная сталь</span>
+                      <span>от 650 ₽</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Нержавеющая сталь</span>
+                      <span>от 860 ₽</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Алюминий</span>
+                      <span>от 560 ₽</span>
+                    </div>
+                  </div>
+                  <div class="table-price__line">
+                    <div class="table-price__cell">
+                      <span class="hide">Толщина</span>
+                      <span>20 мм</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Чёрная сталь</span>
+                      <span>от 780 ₽</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Нержавеющая сталь</span>
+                      <span>от 940 ₽</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Алюминий</span>
+                      <span>от 650 ₽</span>
+                    </div>
+                  </div>
+                  <div class="table-price__line">
+                    <div class="table-price__cell">
+                      <span class="hide">Толщина</span>
+                      <span>40 мм</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Чёрная сталь</span>
+                      <span>от 1230 ₽</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Нержавеющая сталь</span>
+                      <span>от 1130 ₽</span>
+                    </div>
+                    <div class="table-price__cell">
+                      <span class="hide">Алюминий</span>
+                      <span>от 890 ₽</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-scrollbar"></div>
+          </div>
+        </div>
+
+        <div class="section-process__bottom">
+          <article class="card-process">
+            <div class="card-process__top">
+              <span>Ориентировочные цены за час обработки</span>
+              <p>Итоговая стоимость зависит от чертежа, материала, допусков и объёма партии - точный расчёт делаем по вашей КД.</p>
+            </div>
+            <div class="card-process__bottom">
+              <button class="btn-reset btn-red btn-hover js-open-modal" data-modal="feedback-modal">
+                <span class="btn-hover-wrapper">
+                  <span class="text" data-text="рассчитать стоимость">рассчитать стоимость</span>
+                </span>
+              </button>
+            </div>
+          </article>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="section-advantages type-1 light">
+    <div class="container">
+      <div class="section-advantages__wrapper">
+        <div class="section-advantages__line-title">
+          <h2 class="section-advantages__title">преимущества</h2>
+          <div class="text-box">
+            <p>Производственные процессы в «ЕЦМ» отработаны годами. Мы делаем всё, чтобы наши клиенты получали лучшее</p>
+          </div>
+        </div>
+        <ul class="list-advantages list-reset">
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/1.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Широкий ассортимент</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/2.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Производство полного цикла</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/3.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Технологичное оборудование</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/4.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Безопасное производство</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/5.svg" alt="svg">
+                </div>
+  
+                <h3 class="card-advantages__title">Точные сроки</h3>
+              </div>
+            </article>
+          </li>
+          <li>
+            <article class="card-advantages">
+              <div class="card-advantages__body">
+                <div class="card-advantages__img">
+                  <img class="Load" img-lazy data-src="img/card-advantages/6.svg" alt="svg">
+                </div>
+
+                <h3 class="card-advantages__title">Продуманные логистические пути</h3>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  @@include('html/boxs/feedback.html')
+</main>
+@@include('html/boxs/footer.html')
+</body>
+</html>
